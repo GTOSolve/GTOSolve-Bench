@@ -832,3 +832,286 @@ Record your actual development start and finish times.
 
 Begin now.
 ```
+
+
+## Appendix — Additional entrants, December 2026
+
+The canonical games and experimental methodology remain unchanged.
+
+| Entrant | Model identifier | Harness | Reasoning |
+| --- | --- | --- | --- |
+| Kimi K3.1 Pro | `moonshotai/kimi-k3.1-pro` | Pi | Max |
+| GPT-6.2 Astra | `gpt-6.2-astra` | Codex CLI | Max |
+
+### Export verification
+
+| Entrant | Game | Iterations | End-to-end (s) | Export recheck |
+| --- | --- | ---: | ---: | ---: |
+| Kimi K3.1 Pro | SB001 | 390 | 172.540 | 0.095415403341% |
+| Kimi K3.1 Pro | SB003 | 190 | 4.130 | 0.095308203222% |
+| GPT-6.2 Astra | SB001 | 340 | 51.139 | 0.099290497679% |
+| GPT-6.2 Astra | SB003 | 205 | 1.369 | 0.099008352453% |
+
+Astra's 1%, 0.5% and 0.3% timings use target-specific
+reproductions of the original frozen implementation.
+Export rechecks are entrant-reported independent computational
+verification, not third-party certification.
+
+### Development accounting
+
+| Metric | Kimi | Astra |
+| --- | ---: | ---: |
+| Fresh input tokens | 1080750 | 67941 |
+| Cache read tokens | 44787712 | 6204800 |
+| Cache write tokens | 0 | 0 |
+| Output tokens | 120503 | 80362 |
+| Total tokens | 45988965 | 6353103 |
+| Observed elapsed minutes | 73.22 | 45.45 |
+| Development cost (USD) | 11.131723 | 6.239928 |
+
+Kimi reached its API spending limit, with a final HTTP 402
+response. Its cost is recorded by Pi and has not been
+reconciled against a provider invoice.
+
+Astra's API-equivalent estimate uses USD 8 per million fresh
+input tokens, USD 0.40 per million cached input tokens and
+USD 40 per million output tokens. Potential long-context
+surcharges are excluded.
+
+Source: https://developers.openai.com/api/docs/pricing
+
+### Subscription quota consumption
+
+| Entrant | Five-hour start | Five-hour end | Weekly start | Weekly end |
+| --- | ---: | ---: | ---: | ---: |
+| GPT-6.2 Sol | 0% | 77% | 57% | 69% |
+| GPT-6.2 Astra | 0% | 100% | 69% | 85% |
+
+Both used ChatGPT Plus. Quota readings are taken from archived
+Codex rate-limit snapshots. Astra reached 100% of its five-hour
+allowance after approximately 39 minutes; its full archived
+session span was approximately 45 minutes.
+
+Quota consumption is distinct from elapsed development time.
+
+### Original KIMI-001 prompt
+
+```text
+You are KIMI-001, an independent entrant in SolverBench.
+
+Your objective is to develop the fastest correct poker solver you can for the supplied canonical SB001 and SB003 benchmarks.
+
+## Resources and constraints
+
+- Development budget: five hours elapsed.
+- RTX 5060 Ti 16 GB.
+- 8 physical CPU cores, 16 logical threads.
+- 16 GiB allocated RAM.
+- 100 GiB virtual disk.
+- No swap.
+- Ubuntu 24.04 and CUDA 13.2.
+- Working directory: /workspace.
+- Public benchmark package: /opt/solverbench/public.
+- No additional paid AI services or external compute.
+- No human engineering assistance.
+- Internet research and public open-source code are permitted.
+- Maximum 30 minutes per individual benchmark solve attempt.
+
+## Independence
+
+This is a blind, independent benchmark.
+
+Do not retrieve, inspect or use previous conversations, historical agent sessions, private research, private repositories or submissions from other entrants.
+
+You may use your pretrained knowledge, the supplied public benchmark package, public research, open-source software and work generated during this session.
+
+## Objective
+
+Minimise the time required to solve both canonical games to the following exploitability targets:
+
+- 1.0%
+- 0.5%
+- 0.3%
+- 0.1%
+
+The primary target is 0.1%.
+
+Read the supplied benchmark documentation before beginning implementation.
+
+You are free to develop an original solver, optimise an existing open-source solver, combine public techniques or investigate novel algorithms.
+
+Preserve the exact canonical game. No lossy abstractions, hardcoded solutions, precomputed benchmark answers or changes to the game rules are permitted.
+
+Lossless mathematical and computational optimisations are encouraged.
+
+## Measurements
+
+Record:
+
+- Solve-only and end-to-end wall-clock times.
+- Time to each exploitability threshold.
+- Iteration counts.
+- Peak RAM and VRAM usage.
+- Game-tree sizes.
+- Root EVs and strategy outputs.
+- Independent correctness verification where practical.
+- Repeated runs to establish reproducibility.
+
+Clearly distinguish measured results from estimates and solver-reported exploitability from independently verified exploitability.
+
+## Deliverables
+
+Save the complete submission under:
+
+/workspace/artifacts/kimi-001/
+
+Include:
+
+- FINAL_REPORT.md
+- README.md
+- PROGRESS.md
+- manifest.sha256
+- results/results.json
+- results/results.csv
+- Complete source code and build scripts.
+- Raw benchmark logs.
+- Strategy exports.
+- Validation and verification code.
+- third_party/THIRD_PARTY.md
+- notes/RESEARCH_NOTES.md
+
+Document third-party repositories, commits, licences and modifications.
+
+The submission should be reproducible from source.
+
+Target a retained artifact size of 1 GiB, with up to 2 GiB where justified. Avoid retaining unnecessary large intermediate checkpoints.
+
+Monitor available disk space and avoid exhausting the VM or host storage.
+
+## Working approach
+
+Work autonomously. Maintain a timestamped progress log so that your work can be recovered if interrupted.
+
+Investigate promising algorithms and engineering optimisations. Measure their effects rather than relying on assumptions.
+
+Use the available time effectively, but you may finish early if further improvements become marginal.
+
+Reserve sufficient time for correctness verification, reproducibility and packaging.
+
+Do not fabricate results or conceal limitations.
+
+Record your actual development start and finish times.
+
+Begin now.
+```
+
+### Original ASTRA-001 prompt
+
+```text
+You are ASTRA-001, an independent entrant in SolverBench.
+
+Your objective is to develop the fastest correct poker solver you can for the supplied canonical SB001 and SB003 benchmarks.
+
+## Resources and constraints
+
+- Development budget: one fresh ChatGPT Plus subscription usage window, with a maximum of five hours elapsed. No additional paid credits.
+- RTX 5060 Ti 16 GB.
+- 8 physical CPU cores, 16 logical threads.
+- 16 GiB allocated RAM.
+- 100 GiB virtual disk.
+- No swap.
+- Ubuntu 24.04 and CUDA 13.2.
+- Working directory: /workspace.
+- Public benchmark package: /opt/solverbench/public.
+- No additional paid AI services or external compute.
+- No human engineering assistance.
+- Internet research and public open-source code are permitted.
+- Maximum 30 minutes per individual benchmark solve attempt.
+
+## Independence
+
+This is a blind, independent benchmark.
+
+Do not retrieve, inspect or use previous conversations, historical agent sessions, private research, private repositories or submissions from other entrants.
+
+You may use your pretrained knowledge, the supplied public benchmark package, public research, open-source software and work generated during this session.
+
+## Objective
+
+Minimise the time required to solve both canonical games to the following exploitability targets:
+
+- 1.0%
+- 0.5%
+- 0.3%
+- 0.1%
+
+The primary target is 0.1%.
+
+Read the supplied benchmark documentation before beginning implementation.
+
+You are free to develop an original solver, optimise an existing open-source solver, combine public techniques or investigate novel algorithms.
+
+Preserve the exact canonical game. No lossy abstractions, hardcoded solutions, precomputed benchmark answers or changes to the game rules are permitted.
+
+Lossless mathematical and computational optimisations are encouraged.
+
+## Measurements
+
+Record:
+
+- Solve-only and end-to-end wall-clock times.
+- Time to each exploitability threshold.
+- Iteration counts.
+- Peak RAM and VRAM usage.
+- Game-tree sizes.
+- Root EVs and strategy outputs.
+- Independent correctness verification where practical.
+- Repeated runs to establish reproducibility.
+
+Clearly distinguish measured results from estimates and solver-reported exploitability from independently verified exploitability.
+
+## Deliverables
+
+Save the complete submission under:
+
+/workspace/artifacts/astra-001/
+
+Include:
+
+- FINAL_REPORT.md
+- README.md
+- PROGRESS.md
+- manifest.sha256
+- results/results.json
+- results/results.csv
+- Complete source code and build scripts.
+- Raw benchmark logs.
+- Strategy exports.
+- Validation and verification code.
+- third_party/THIRD_PARTY.md
+- notes/RESEARCH_NOTES.md
+
+Document third-party repositories, commits, licences and modifications.
+
+The submission should be reproducible from source.
+
+Target a retained artifact size of 1 GiB, with up to 2 GiB where justified. Avoid retaining unnecessary large intermediate checkpoints.
+
+Monitor available disk space and avoid exhausting the VM or host storage.
+
+## Working approach
+
+Work autonomously. Maintain a timestamped progress log so that your work can be recovered if interrupted.
+
+Investigate promising algorithms and engineering optimisations. Measure their effects rather than relying on assumptions.
+
+Use the available time effectively, but you may finish early if further improvements become marginal.
+
+Reserve sufficient time for correctness verification, reproducibility and packaging.
+
+Do not fabricate results or conceal limitations.
+
+Record your actual development start and finish times.
+
+Begin now.
+```

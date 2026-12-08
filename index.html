@@ -5,7 +5,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 </style></head><body><main>
 <h1>GTOSolve Bench v0.1</h1>
 <p><strong>Initial release · December 2026</strong></p>
-<p>A benchmark of poker solvers and AI agents&#x27; ability to develop them. Agents had up to five hours (or one subscription window), internet access and permission to use public code. Each entrant represents one submitted development attempt. All six entrants finished voluntarily within their development allowance.</p>
+<p>A benchmark of poker solvers and AI agents&#x27; ability to develop them. Agents had up to five hours (or one subscription window), internet access and permission to use public code. Each entrant represents one submitted development attempt. The original six entrants finished voluntarily within their development allowance.</p>
 <p>Development: i7-14700F (8 P-cores / 16 threads allocated), 16 GiB RAM, RTX 5060 Ti 16 GB, Ubuntu 24.04. Solve limit: 30 minutes. Selected GPU implementations were also tested on a separate RTX 5090 32 GB system (Ryzen 9 7900, 8 cores / 16 threads, ~59 GiB RAM available).</p>
 <h2>SB001 — single-raised pot</h2>
 <p>BTN vs BB · K♠5♦2♣ · 5 BB pot · 97.5 BB effective stack remaining · 1 bet/raise size: 50% of pot</p>
@@ -24,6 +24,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <th scope="col" data-label="Peak VRAM (GiB)" data-kind="number" class="numeric">Peak VRAM<br>(GiB)</th>
 <th scope="col" data-label="Agent runtime" data-kind="duration" class="numeric">Agent<br>runtime</th>
 <th scope="col" data-label="Est. development/API cost (USD)" data-kind="cost" class="numeric">Est. dev/API<br>cost (USD)</th>
+<th scope="col" data-label="5h quota used (%)" data-kind="number" class="numeric">5h quota used (%)</th>
 </tr></thead>
 <tbody>
 <tr>
@@ -40,6 +41,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">9.22</td>
 <td style="text-align:right">1h 14m</td>
 <td style="text-align:right">$5.90</td>
+<td style="text-align:right">77%</td>
 </tr>
 <tr>
 <td>Gemini 4 Neon</td>
@@ -55,6 +57,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">6.26</td>
 <td style="text-align:right">1h 50m</td>
 <td style="text-align:right">$15.33</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>Claude Opus 5.5</td>
@@ -70,6 +73,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">6.64</td>
 <td style="text-align:right">1h 38m</td>
 <td style="text-align:right">$22.73</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>GPT-6.2 Sol</td>
@@ -85,6 +89,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">8.87</td>
 <td style="text-align:right">1h 14m</td>
 <td style="text-align:right">$5.90</td>
+<td style="text-align:right">77%</td>
 </tr>
 <tr>
 <td>Gemini 4 Neon</td>
@@ -100,6 +105,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">5.81</td>
 <td style="text-align:right">1h 50m</td>
 <td style="text-align:right">$15.33</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>GTOpen</td>
@@ -113,6 +119,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">38.3</td>
 <td style="text-align:right">15.43</td>
 <td style="text-align:right">24.22</td>
+<td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 </tr>
@@ -130,6 +137,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">6.29</td>
 <td style="text-align:right">1h 38m</td>
 <td style="text-align:right">$22.73</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>Amazon Ergo 1.0</td>
@@ -145,6 +153,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">14.81</td>
 <td style="text-align:right">2h 21m</td>
 <td style="text-align:right">$4.25</td>
+<td style="text-align:right">N/A</td>
 </tr>
 <tr>
 <td>b-inary/postflop-solver</td>
@@ -158,6 +167,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">463.214</td>
 <td style="text-align:right">5.76</td>
 <td style="text-align:right">N/A</td>
+<td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 </tr>
@@ -190,6 +200,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">N/A</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>DeepSeek V4.1 Flash</td>
@@ -205,6 +216,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">N/A</td>
 <td style="text-align:right">1h 04m</td>
 <td style="text-align:right">$0.29</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>GTOpen</td>
@@ -220,6 +232,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>DeepSeek V4.1 Flash</td>
@@ -235,6 +248,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">N/A</td>
 <td style="text-align:right">1h 04m</td>
 <td style="text-align:right">$0.29</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>DeepSeek V4.1 Flash</td>
@@ -250,6 +264,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">N/A</td>
 <td style="text-align:right">1h 04m</td>
 <td style="text-align:right">$0.29</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>TexasSolver</td>
@@ -263,6 +278,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">DNF</td>
 <td style="text-align:right">13.61</td>
 <td style="text-align:right">N/A</td>
+<td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 </tr>
@@ -280,6 +296,39 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">N/A</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>Kimi K3.1 Pro</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">38.400</td>
+<td style="text-align:right">51.200</td>
+<td style="text-align:right">68.300</td>
+<td style="text-align:right">166.500</td>
+<td style="text-align:right">9.97</td>
+<td style="text-align:right">13.75</td>
+<td style="text-align:right">1h 13m</td>
+<td style="text-align:right">$11.13</td>
+<td style="text-align:right">N/A</td>
+</tr>
+<tr>
+<td>GPT-6.2 Astra</td>
+<td>AI</td>
+<td>Codex CLI</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">15.107</td>
+<td style="text-align:right">21.126</td>
+<td style="text-align:right">27.129</td>
+<td style="text-align:right">50.077</td>
+<td style="text-align:right">0.74</td>
+<td style="text-align:right">8.37</td>
+<td style="text-align:right">0h 45m</td>
+<td style="text-align:right">$6.24</td>
+<td style="text-align:right">100%</td>
 </tr>
 </tbody></table></div>
 <h2>SB003 — three-bet pot</h2>
@@ -299,6 +348,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <th scope="col" data-label="Peak VRAM (GiB)" data-kind="number" class="numeric">Peak VRAM<br>(GiB)</th>
 <th scope="col" data-label="Agent runtime" data-kind="duration" class="numeric">Agent<br>runtime</th>
 <th scope="col" data-label="Est. development/API cost (USD)" data-kind="cost" class="numeric">Est. dev/API<br>cost (USD)</th>
+<th scope="col" data-label="5h quota used (%)" data-kind="number" class="numeric">5h quota used (%)</th>
 </tr></thead>
 <tbody>
 <tr>
@@ -315,6 +365,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">0.86</td>
 <td style="text-align:right">1h 14m</td>
 <td style="text-align:right">$5.90</td>
+<td style="text-align:right">77%</td>
 </tr>
 <tr>
 <td>Claude Opus 5.5</td>
@@ -330,6 +381,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">0.88</td>
 <td style="text-align:right">1h 38m</td>
 <td style="text-align:right">$22.73</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>Gemini 4 Neon</td>
@@ -345,6 +397,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">0.73</td>
 <td style="text-align:right">1h 50m</td>
 <td style="text-align:right">$15.33</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>GPT-6.2 Sol</td>
@@ -360,6 +413,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">0.51</td>
 <td style="text-align:right">1h 14m</td>
 <td style="text-align:right">$5.90</td>
+<td style="text-align:right">77%</td>
 </tr>
 <tr>
 <td>Claude Opus 5.5</td>
@@ -375,6 +429,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">0.53</td>
 <td style="text-align:right">1h 38m</td>
 <td style="text-align:right">$22.73</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>GTOpen</td>
@@ -388,6 +443,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">1.0</td>
 <td style="text-align:right">1.17</td>
 <td style="text-align:right">1.56</td>
+<td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 </tr>
@@ -405,6 +461,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">0.34</td>
 <td style="text-align:right">1h 50m</td>
 <td style="text-align:right">$15.33</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>Amazon Ergo 1.0</td>
@@ -420,6 +477,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">0.68</td>
 <td style="text-align:right">2h 21m</td>
 <td style="text-align:right">$4.25</td>
+<td style="text-align:right">N/A</td>
 </tr>
 <tr>
 <td>GTOpen</td>
@@ -433,6 +491,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">3.8</td>
 <td style="text-align:right">1.18</td>
 <td style="text-align:right">1.21</td>
+<td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 </tr>
@@ -450,6 +509,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">N/A</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>DeepSeek V4.1 Flash (isolated)</td>
@@ -465,6 +525,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">N/A</td>
 <td style="text-align:right">1h 04m</td>
 <td style="text-align:right">$0.29</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>GTOpen</td>
@@ -478,6 +539,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">29.6</td>
 <td style="text-align:right">0.58</td>
 <td style="text-align:right">N/A</td>
+<td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
 </tr>
@@ -510,6 +572,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">N/A</td>
 <td style="text-align:right">—</td>
 <td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>DeepSeek V4.1 Flash</td>
@@ -525,6 +588,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">N/A</td>
 <td style="text-align:right">1h 04m</td>
 <td style="text-align:right">$0.29</td>
+<td style="text-align:right">—</td>
 </tr>
 <tr>
 <td>DeepSeek V4.1 Flash</td>
@@ -540,12 +604,47 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <td style="text-align:right">N/A</td>
 <td style="text-align:right">1h 04m</td>
 <td style="text-align:right">$0.29</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>Kimi K3.1 Pro</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">1.000</td>
+<td style="text-align:right">1.800</td>
+<td style="text-align:right">2.200</td>
+<td style="text-align:right">3.200</td>
+<td style="text-align:right">0.88</td>
+<td style="text-align:right">0.93</td>
+<td style="text-align:right">1h 13m</td>
+<td style="text-align:right">$11.13</td>
+<td style="text-align:right">N/A</td>
+</tr>
+<tr>
+<td>GPT-6.2 Astra</td>
+<td>AI</td>
+<td>Codex CLI</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">0.344</td>
+<td style="text-align:right">0.472</td>
+<td style="text-align:right">0.574</td>
+<td style="text-align:right">1.037</td>
+<td style="text-align:right">0.48</td>
+<td style="text-align:right">0.66</td>
+<td style="text-align:right">0h 45m</td>
+<td style="text-align:right">$6.24</td>
+<td style="text-align:right">100%</td>
 </tr>
 </tbody></table></div>
 <p class="small-note">* MiniMax M4: provisional solver-reported results; checkpoint times include setup. Final policies were not verified and root EVs differ from reference values.</p>
 <p class="small-note">Times are seconds to the first recorded exploitability checkpoint. Verification methods and process wall times are in the methodology. RTX 5090 times are five-run medians. DNF = target not reached; OOM = out of memory; N/I = no GPU implementation; N/A = not applicable; — = not recorded. 8C = allocated CPU cores; T = solver threads.</p>
 <p class="small-note">Peak RAM is process RSS; peak VRAM is sampled device memory. Agent runtime is the elapsed span of relevant archived session events. Development/API cost is per session: estimated for the original four entrants and provider-reported for Ergo and MiniMax.</p>
 <p class="small-note">DeepSeek SB003 timings use the isolated run. Ergo and MiniMax were tested on RTX 5060 Ti only.</p>
+<p class="small-note">Kimi and Astra were tested on RTX 5060 Ti only. Astra&#x27;s lower-threshold timings are target-specific reproductions of its frozen original implementation. </p>
+<p class="small-note">Kimi reached its API spending limit after approximately $11.13 in session-recorded costs. Astra reached 100% of its five-hour subscription quota. Quota percentages measure provider-reported consumption, not elapsed time. N/A = not applicable; — = not recorded. Astra&#x27;s API-equivalent cost uses standard short-context tariffs, excluding potential long-context surcharges.</p>
 <h2>External commercial reference (as measured by Lucid)</h2>
 <div class="table-wrap"><table class="benchmark" id="commercial" data-default-sort="4" aria-label="commercial results">
 <thead><tr>
@@ -574,6 +673,7 @@ main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:no
 <p>Source: <a href="https://lucidpoker.com/max-whitepaper">Lucid white paper</a>, SB001 flop and nominal stack depth. Pio v2.0.8: one solve; Lucid: three-run mean. Pio v3 was not tested. Exact benchmark equivalence has not been established.</p>
 <h2>Validation</h2>
 <p>Across 5,166 matched hand EV comparisons against GTO+, mean absolute differences by solver/game ranged from 0.0011 to 0.0054 BB; the largest individual difference was 0.0697 BB. The comparison is approximate: GTO+ rounds two SB001 raises to 37 and 76 BB, and SB001 BTN reference EVs are conditional on a BB check. <a href="https://github.com/GTOSolve/benchmark/blob/main/METHODOLOGY.md" data-local-doc="METHODOLOGY.md">Methodology</a> includes verification methods, iteration counts, export sizes, agent prompts and development costs.</p>
+
 <h2>Further information</h2>
 <p><a href="https://github.com/GTOSolve/benchmark/blob/main/METHODOLOGY.md" data-local-doc="METHODOLOGY.md">Methodology</a> · <a href="SB001.json">SB001 specification</a> · <a href="SB003.json">SB003 specification</a> · <a href="results.csv">Machine-readable results</a> · <a href="https://github.com/GTOSolve/benchmark/blob/main/CHANGELOG.md" data-local-doc="CHANGELOG.md">Changelog</a></p>
 <p>Feedback, comparable submissions and research enquiries are welcome at <a href="mailto:research@gtosolve.com">research@gtosolve.com</a> or via <a href="https://github.com/GTOSolve/benchmark/issues">GitHub issues</a>.</p>

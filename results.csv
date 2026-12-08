@@ -415,3 +415,61 @@ process_wall_time,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,pr
 process_wall_time,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,process_wall_time_at_0.1_pct,1.02,s,recorded,Original entrant final report; full export excluded; median of two SB001/five SB003 runs.
 process_wall_time,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,process_wall_time_at_0.1_pct,35.5,s,recorded,Original entrant final report; includes compressed export; GNU time.
 process_wall_time,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,process_wall_time_at_0.1_pct,1.82,s,recorded,Original entrant final report; includes compressed export; GNU time.
+controlled_timing,SB001,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,time_to_1.0_pct,38.4,s,recorded,Original submitted checkpoints.
+controlled_timing,SB001,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,time_to_0.5_pct,51.2,s,recorded,Original submitted checkpoints.
+controlled_timing,SB001,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,time_to_0.3_pct,68.3,s,recorded,Original submitted checkpoints.
+controlled_timing,SB001,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,time_to_0.1_pct,166.5,s,recorded,Original submitted checkpoints.
+resource_usage,SB001,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,peak_host_rss,9.966999053955078,GiB,recorded,Original submitted checkpoints.
+resource_usage,SB001,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,peak_device_vram,13.748046875,GiB,recorded,Original submitted checkpoints.
+convergence_export,SB001,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.1_pct,390,iterations,recorded,Original submitted checkpoints.
+convergence_export,SB001,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,strategy_export_size,889607068,bytes,recorded,Original submitted checkpoints.
+representative_verification,SB001,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.095415403341,percent,export_recheck,Original submitted checkpoints.
+controlled_timing,SB001,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_1.0_pct,15.10686897,s,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+controlled_timing,SB001,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.5_pct,21.12605784,s,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+controlled_timing,SB001,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.3_pct,27.129469986,s,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+controlled_timing,SB001,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.1_pct,50.077080296,s,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+resource_usage,SB001,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,peak_host_rss,0.7354545593261719,GiB,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+resource_usage,SB001,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,peak_device_vram,8.37109375,GiB,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+convergence_export,SB001,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,iterations_to_0.1_pct,340,iterations,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+convergence_export,SB001,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,strategy_export_size,1093040030,bytes,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+representative_verification,SB001,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.099290497679,percent,export_recheck,Frozen original implementation; lower thresholds from target-specific reproductions.
+controlled_timing,SB003,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,time_to_1.0_pct,1.0,s,recorded,Original submitted checkpoints.
+controlled_timing,SB003,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,time_to_0.5_pct,1.8,s,recorded,Original submitted checkpoints.
+controlled_timing,SB003,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,time_to_0.3_pct,2.2,s,recorded,Original submitted checkpoints.
+controlled_timing,SB003,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,time_to_0.1_pct,3.2,s,recorded,Original submitted checkpoints.
+resource_usage,SB003,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,peak_host_rss,0.8770751953125,GiB,recorded,Original submitted checkpoints.
+resource_usage,SB003,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,peak_device_vram,0.92578125,GiB,recorded,Original submitted checkpoints.
+convergence_export,SB003,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.1_pct,190,iterations,recorded,Original submitted checkpoints.
+convergence_export,SB003,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,strategy_export_size,49086421,bytes,recorded,Original submitted checkpoints.
+representative_verification,SB003,Kimi K3.1 Pro,AI,Pi,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.095308203222,percent,export_recheck,Original submitted checkpoints.
+controlled_timing,SB003,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_1.0_pct,0.343581879,s,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+controlled_timing,SB003,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.5_pct,0.471727866,s,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+controlled_timing,SB003,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.3_pct,0.574404139,s,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+controlled_timing,SB003,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,time_to_0.1_pct,1.036900241,s,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+resource_usage,SB003,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,peak_host_rss,0.4821662902832031,GiB,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+resource_usage,SB003,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,peak_device_vram,0.6640625,GiB,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+convergence_export,SB003,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,iterations_to_0.1_pct,205,iterations,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+convergence_export,SB003,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,strategy_export_size,58027287,bytes,recorded,Frozen original implementation; lower thresholds from target-specific reproductions.
+representative_verification,SB003,GPT-6.2 Astra,AI,Codex CLI,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.099008352453,percent,export_recheck,Frozen original implementation; lower thresholds from target-specific reproductions.
+development_usage,,Kimi K3.1 Pro,AI,Pi,Max,,fresh_input_tokens,1080750,tokens,recorded,Archived session accounting.
+development_usage,,Kimi K3.1 Pro,AI,Pi,Max,,cache_read_tokens,44787712,tokens,recorded,Archived session accounting.
+development_usage,,Kimi K3.1 Pro,AI,Pi,Max,,cache_write_tokens,0,tokens,recorded,Archived session accounting.
+development_usage,,Kimi K3.1 Pro,AI,Pi,Max,,output_tokens,120503,tokens,recorded,Archived session accounting.
+development_usage,,Kimi K3.1 Pro,AI,Pi,Max,,total_tokens,45988965,tokens,recorded,Archived session accounting.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,fresh_input_tokens,67941,tokens,recorded,Archived session accounting.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,cache_read_tokens,6204800,tokens,recorded,Archived session accounting.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,cache_write_tokens,0,tokens,recorded,Archived session accounting.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,output_tokens,80362,tokens,recorded,Archived session accounting.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,total_tokens,6353103,tokens,recorded,Archived session accounting.
+development_usage,,Kimi K3.1 Pro,AI,Pi,Max,,session_recorded_api_cost,11.131723,USD,session_reported,Pi recorded cost; spending limit reached.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,api_equivalent_cost,6.239928,USD,estimated,Standard short-context tariffs.
+development_usage,,Kimi K3.1 Pro,AI,Pi,Max,,observed_agent_elapsed_time,4393.497,s,observed_session_span,First to last archived session event.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,observed_agent_elapsed_time,2727.075,s,observed_session_span,First to last archived session event.
+development_usage,,GPT-6.2 Sol,AI,Codex CLI,Extra high,,five_hour_quota_start,0,percent,observed_quota_snapshot,Archived Codex quota records.
+development_usage,,GPT-6.2 Sol,AI,Codex CLI,Extra high,,five_hour_quota_end,77,percent,observed_quota_snapshot,Archived Codex quota records.
+development_usage,,GPT-6.2 Sol,AI,Codex CLI,Extra high,,weekly_quota_start,57,percent,observed_quota_snapshot,Archived Codex quota records.
+development_usage,,GPT-6.2 Sol,AI,Codex CLI,Extra high,,weekly_quota_end,69,percent,observed_quota_snapshot,Archived Codex quota records.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,five_hour_quota_start,0,percent,observed_quota_snapshot,Archived Codex quota records.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,five_hour_quota_end,100,percent,observed_quota_snapshot,Archived Codex quota records.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,weekly_quota_start,69,percent,observed_quota_snapshot,Archived Codex quota records.
+development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,weekly_quota_end,85,percent,observed_quota_snapshot,Archived Codex quota records.
