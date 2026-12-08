@@ -13,12 +13,12 @@ BTN vs BB · K♠5♦2♣ · 5 BB pot · 97.5 BB effective stack remaining · 1 
 | Solver/model | Type | Harness | Reasoning | Hardware | 1% (s) | 0.5% (s) | 0.3% (s) | 0.1% (s) | Peak RAM (GiB) | Peak VRAM (GiB) | Agent runtime | Est. development/API cost (USD) | 5h quota used (%) |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | GPT-6.2 Sol | AI | Codex CLI | Extra high | RTX 5090 | 1.950 | 2.515 | 3.079 | 6.173 | 0.35 | 9.22 | 1h 14m | $5.90 | 77% |
-| Gemini 4 Neon | AI | Antigravity | High | RTX 5090 | 3.713 | 4.633 | 5.549 | 9.757 | 2.68 | 6.26 | 1h 50m | $15.33 | — |
-| Claude Opus 5.5 | AI | Claude Code | Extra high | RTX 5090 | 3.271 | 4.150 | 5.410 | 10.548 | 0.20 | 6.64 | 1h 38m | $22.73 | — |
+| Gemini 4 Neon | AI | Antigravity | High | RTX 5090 | 3.713 | 4.633 | 5.549 | 9.757 | 2.68 | 6.26 | 1h 50m | $15.33 | 52.67% |
+| Claude Opus 5.5 | AI | Claude Code | Extra high | RTX 5090 | 3.271 | 4.150 | 5.410 | 10.548 | 0.20 | 6.64 | 1h 38m | $22.73 | ~63% |
 | GPT-6.2 Sol | AI | Codex CLI | Extra high | RTX 5060 Ti | 8.524 | 10.986 | 13.445 | 26.912 | 0.35 | 8.87 | 1h 14m | $5.90 | 77% |
-| Gemini 4 Neon | AI | Antigravity | High | RTX 5060 Ti | 12.564 | 15.056 | 18.984 | 33.713 | 2.68 | 5.81 | 1h 50m | $15.33 | — |
+| Gemini 4 Neon | AI | Antigravity | High | RTX 5060 Ti | 12.564 | 15.056 | 18.984 | 33.713 | 2.68 | 5.81 | 1h 50m | $15.33 | 52.67% |
 | GTOpen | Open source | — | — | RTX 5090 | 11.5 | 16.3 | 21.1 | 38.3 | 15.43 | 24.22 | — | — | — |
-| Claude Opus 5.5 | AI | Claude Code | Extra high | RTX 5060 Ti | 12.882 | 16.343 | 21.317 | 41.612 | 0.20 | 6.29 | 1h 38m | $22.73 | — |
+| Claude Opus 5.5 | AI | Claude Code | Extra high | RTX 5060 Ti | 12.882 | 16.343 | 21.317 | 41.612 | 0.20 | 6.29 | 1h 38m | $22.73 | ~63% |
 | GPT-6.2 Astra | AI | Codex CLI | Max | RTX 5060 Ti | 15.107 | 21.126 | 27.129 | 50.077 | 0.74 | 8.37 | 0h 45m | $6.24 | 100% |
 | Amazon Ergo 1.0 | AI | Pi | Max | RTX 5060 Ti | 35.2 | 49.3 | 63.4 | 112.9 | 4.32 | 14.81 | 2h 21m | $4.25 | N/A |
 | Kimi K3.1 Pro | AI | Pi | Max | RTX 5060 Ti | 38.400 | 51.200 | 68.300 | 166.500 | 9.97 | 13.75 | 1h 13m | $11.13 | N/A |
@@ -38,13 +38,13 @@ BTN vs BB · A♠K♦7♠ · 20 BB pot · 90 BB effective stack remaining · 1 b
 | Solver/model | Type | Harness | Reasoning | Hardware | 1% (s) | 0.5% (s) | 0.3% (s) | 0.1% (s) | Peak RAM (GiB) | Peak VRAM (GiB) | Agent runtime | Est. development/API cost (USD) | 5h quota used (%) |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | GPT-6.2 Sol | AI | Codex CLI | Extra high | RTX 5090 | 0.105 | 0.105 | 0.137 | 0.262 | 0.28 | 0.86 | 1h 14m | $5.90 | 77% |
-| Claude Opus 5.5 | AI | Claude Code | Extra high | RTX 5090 | 0.087 | 0.129 | 0.159 | 0.286 | 0.18 | 0.88 | 1h 38m | $22.73 | — |
-| Gemini 4 Neon | AI | Antigravity | High | RTX 5090 | 0.144 | 0.193 | 0.291 | 0.471 | 0.31 | 0.73 | 1h 50m | $15.33 | — |
+| Claude Opus 5.5 | AI | Claude Code | Extra high | RTX 5090 | 0.087 | 0.129 | 0.159 | 0.286 | 0.18 | 0.88 | 1h 38m | $22.73 | ~63% |
+| Gemini 4 Neon | AI | Antigravity | High | RTX 5090 | 0.144 | 0.193 | 0.291 | 0.471 | 0.31 | 0.73 | 1h 50m | $15.33 | 52.67% |
 | GPT-6.2 Sol | AI | Codex CLI | Extra high | RTX 5060 Ti | 0.221 | 0.220 | 0.288 | 0.556 | 0.28 | 0.51 | 1h 14m | $5.90 | 77% |
-| Claude Opus 5.5 | AI | Claude Code | Extra high | RTX 5060 Ti | 0.241 | 0.355 | 0.440 | 0.789 | 0.18 | 0.53 | 1h 38m | $22.73 | — |
+| Claude Opus 5.5 | AI | Claude Code | Extra high | RTX 5060 Ti | 0.241 | 0.355 | 0.440 | 0.789 | 0.18 | 0.53 | 1h 38m | $22.73 | ~63% |
 | GTOpen | Open source | — | — | RTX 5090 | 0.3 | 0.4 | 0.5 | 1.0 | 1.17 | 1.56 | — | — | — |
 | GPT-6.2 Astra | AI | Codex CLI | Max | RTX 5060 Ti | 0.344 | 0.472 | 0.574 | 1.037 | 0.48 | 0.66 | 0h 45m | $6.24 | 100% |
-| Gemini 4 Neon | AI | Antigravity | High | RTX 5060 Ti | 0.505 | 0.692 | 0.907 | 1.607 | 0.31 | 0.34 | 1h 50m | $15.33 | — |
+| Gemini 4 Neon | AI | Antigravity | High | RTX 5060 Ti | 0.505 | 0.692 | 0.907 | 1.607 | 0.31 | 0.34 | 1h 50m | $15.33 | 52.67% |
 | Amazon Ergo 1.0 | AI | Pi | Max | RTX 5060 Ti | 1.0 | 1.3 | 1.7 | 3.2 | 0.55 | 0.68 | 2h 21m | $4.25 | N/A |
 | Kimi K3.1 Pro | AI | Pi | Max | RTX 5060 Ti | 1.000 | 1.800 | 2.200 | 3.200 | 0.88 | 0.93 | 1h 13m | $11.13 | N/A |
 | GTOpen | Open source | — | — | RTX 5060 Ti | 1.0 | 1.5 | 2.0 | 3.8 | 1.18 | 1.21 | — | — | — |
