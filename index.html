@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GTOSolve Bench v0.1</title><style>*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#24292f;background:#fff}main{max-width:1200px;margin:0 auto;padding:32px 24px 60px}h1{font-size:2rem;margin:0 0 12px;letter-spacing:-.025em}h2{font-size:1.32rem;margin:36px 0 12px;border-bottom:1px solid #d0d7de;padding-bottom:7px}p{margin:12px 0}a{color:#0969da;text-underline-offset:2px}table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.4;font-variant-numeric:tabular-nums}th,td{padding:8px 9px;text-align:left;border-bottom:1px solid #d8dee4;white-space:nowrap}th{background:#f6f8fa;border-top:1px solid #d8dee4;font-weight:600}td[style*="right"],th[style*="right"]{text-align:right}tr:nth-child(even) td{background:#fafbfc}.table-wrap{overflow-x:auto;margin:12px 0 16px}code{font-size:.9em}footer{margin-top:32px;font-size:12px;color:#57606a}@media(max-width:650px){main{padding:22px 12px}h1{font-size:1.65rem}table{font-size:12px}}
+/* Compact, sortable benchmark tables. */
+main{max-width:1320px}.benchmark th,.benchmark td{padding:6px 5px;white-space:normal}.benchmark td:nth-child(n+6){white-space:nowrap;text-align:right}.benchmark td:first-child{min-width:122px;overflow-wrap:anywhere}.benchmark td:nth-child(5){min-width:76px}.benchmark th{vertical-align:bottom}.table-controls{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:4px 0;color:#57606a;font-size:12px}.table-controls button{font:inherit;color:#24292f;background:#f6f8fa;border:1px solid #d0d7de;border-radius:4px;padding:3px 9px;cursor:pointer}.sort-button{display:flex;align-items:flex-end;justify-content:space-between;gap:3px;width:100%;border:0;background:none;padding:0;color:inherit;font:inherit;text-align:inherit;cursor:pointer}.sort-indicator{color:#57606a;font-size:10px}.filter-row th{padding:4px 4px 6px;vertical-align:top;border-top:0}.filter-row input,.filter-row select{width:100%;min-width:0;max-width:100%;font:inherit;font-size:11px;color:#24292f;background:white;border:1px solid #d0d7de;border-radius:3px;padding:4px 3px}.filter-row input::placeholder{color:#6e7781}.benchmark .numeric{min-width:57px;text-align:right}.benchmark th[data-kind="duration"]{min-width:72px}.benchmark th[data-kind="cost"]{min-width:85px}.benchmark [hidden]{display:none}.small-note{font-size:13px;color:#57606a}.provisional td:first-child{font-weight:500}.sort-button:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid #0969da;outline-offset:2px}@media(max-width:650px){.benchmark{min-width:960px}.table-controls{font-size:11px}}
+</style></head><body><main>
+<h1>GTOSolve Bench v0.1</h1>
+<p><strong>Initial release · December 2026</strong></p>
+<p>A benchmark of poker solvers and AI agents&#x27; ability to develop them. Agents had up to five hours (or one subscription window), internet access and permission to use public code. Each entrant represents one submitted development attempt. All six entrants finished voluntarily within their development allowance.</p>
+<p>Development: i7-14700F (8 P-cores / 16 threads allocated), 16 GiB RAM, RTX 5060 Ti 16 GB, Ubuntu 24.04. Solve limit: 30 minutes. Selected GPU implementations were also tested on a separate RTX 5090 32 GB system (Ryzen 9 7900, 8 cores / 16 threads, ~59 GiB RAM available).</p>
+<h2>SB001 — single-raised pot</h2>
+<p>BTN vs BB · K♠5♦2♣ · 5 BB pot · 97.5 BB effective stack remaining · 1 bet/raise size: 50% of pot</p>
+<div class="table-wrap"><table class="benchmark" id="SB001" data-default-sort="8" aria-label="SB001 results">
+<thead><tr>
+<th scope="col" data-label="Solver/model" data-kind="text">Solver/model</th>
+<th scope="col" data-label="Type" data-kind="text">Type</th>
+<th scope="col" data-label="Harness" data-kind="text">Harness</th>
+<th scope="col" data-label="Reasoning" data-kind="text">Reasoning</th>
+<th scope="col" data-label="Hardware" data-kind="text">Hardware</th>
+<th scope="col" data-label="1% (s)" data-kind="number" class="numeric">1%<br>(s)</th>
+<th scope="col" data-label="0.5% (s)" data-kind="number" class="numeric">0.5%<br>(s)</th>
+<th scope="col" data-label="0.3% (s)" data-kind="number" class="numeric">0.3%<br>(s)</th>
+<th scope="col" data-label="0.1% (s)" data-kind="number" class="numeric">0.1%<br>(s)</th>
+<th scope="col" data-label="Peak RAM (GiB)" data-kind="number" class="numeric">Peak RAM<br>(GiB)</th>
+<th scope="col" data-label="Peak VRAM (GiB)" data-kind="number" class="numeric">Peak VRAM<br>(GiB)</th>
+<th scope="col" data-label="Agent runtime" data-kind="duration" class="numeric">Agent<br>runtime</th>
+<th scope="col" data-label="Est. development/API cost (USD)" data-kind="cost" class="numeric">Est. dev/API<br>cost (USD)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>GPT-6.2 Sol</td>
+<td>AI</td>
+<td>Codex CLI</td>
+<td>Extra high</td>
+<td>RTX 5090</td>
+<td style="text-align:right">1.950</td>
+<td style="text-align:right">2.515</td>
+<td style="text-align:right">3.079</td>
+<td style="text-align:right">6.173</td>
+<td style="text-align:right">0.35</td>
+<td style="text-align:right">9.22</td>
+<td style="text-align:right">1h 14m</td>
+<td style="text-align:right">$5.90</td>
+</tr>
+<tr>
+<td>Gemini 4 Neon</td>
+<td>AI</td>
+<td>Antigravity</td>
+<td>High</td>
+<td>RTX 5090</td>
+<td style="text-align:right">3.713</td>
+<td style="text-align:right">4.633</td>
+<td style="text-align:right">5.549</td>
+<td style="text-align:right">9.757</td>
+<td style="text-align:right">2.68</td>
+<td style="text-align:right">6.26</td>
+<td style="text-align:right">1h 50m</td>
+<td style="text-align:right">$15.33</td>
+</tr>
+<tr>
+<td>Claude Opus 5.5</td>
+<td>AI</td>
+<td>Claude Code</td>
+<td>Extra high</td>
+<td>RTX 5090</td>
+<td style="text-align:right">3.271</td>
+<td style="text-align:right">4.150</td>
+<td style="text-align:right">5.410</td>
+<td style="text-align:right">10.548</td>
+<td style="text-align:right">0.20</td>
+<td style="text-align:right">6.64</td>
+<td style="text-align:right">1h 38m</td>
+<td style="text-align:right">$22.73</td>
+</tr>
+<tr>
+<td>GPT-6.2 Sol</td>
+<td>AI</td>
+<td>Codex CLI</td>
+<td>Extra high</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">8.524</td>
+<td style="text-align:right">10.986</td>
+<td style="text-align:right">13.445</td>
+<td style="text-align:right">26.912</td>
+<td style="text-align:right">0.35</td>
+<td style="text-align:right">8.87</td>
+<td style="text-align:right">1h 14m</td>
+<td style="text-align:right">$5.90</td>
+</tr>
+<tr>
+<td>Gemini 4 Neon</td>
+<td>AI</td>
+<td>Antigravity</td>
+<td>High</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">12.564</td>
+<td style="text-align:right">15.056</td>
+<td style="text-align:right">18.984</td>
+<td style="text-align:right">33.713</td>
+<td style="text-align:right">2.68</td>
+<td style="text-align:right">5.81</td>
+<td style="text-align:right">1h 50m</td>
+<td style="text-align:right">$15.33</td>
+</tr>
+<tr>
+<td>GTOpen</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>RTX 5090</td>
+<td style="text-align:right">11.5</td>
+<td style="text-align:right">16.3</td>
+<td style="text-align:right">21.1</td>
+<td style="text-align:right">38.3</td>
+<td style="text-align:right">15.43</td>
+<td style="text-align:right">24.22</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>Claude Opus 5.5</td>
+<td>AI</td>
+<td>Claude Code</td>
+<td>Extra high</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">12.882</td>
+<td style="text-align:right">16.343</td>
+<td style="text-align:right">21.317</td>
+<td style="text-align:right">41.612</td>
+<td style="text-align:right">0.20</td>
+<td style="text-align:right">6.29</td>
+<td style="text-align:right">1h 38m</td>
+<td style="text-align:right">$22.73</td>
+</tr>
+<tr>
+<td>Amazon Ergo 1.0</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">35.2</td>
+<td style="text-align:right">49.3</td>
+<td style="text-align:right">63.4</td>
+<td style="text-align:right">112.9</td>
+<td style="text-align:right">4.32</td>
+<td style="text-align:right">14.81</td>
+<td style="text-align:right">2h 21m</td>
+<td style="text-align:right">$4.25</td>
+</tr>
+<tr>
+<td>b-inary/postflop-solver</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>i7 8C</td>
+<td style="text-align:right">118.267</td>
+<td style="text-align:right">162.930</td>
+<td style="text-align:right">207.831</td>
+<td style="text-align:right">463.214</td>
+<td style="text-align:right">5.76</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr class="provisional">
+<td>MiniMax M4*</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">113.367</td>
+<td style="text-align:right">178.038</td>
+<td style="text-align:right">253.510</td>
+<td style="text-align:right">598.496</td>
+<td style="text-align:right">0.18</td>
+<td style="text-align:right">11.75</td>
+<td style="text-align:right">2h 47m</td>
+<td style="text-align:right">$4.27</td>
+</tr>
+<tr>
+<td>GTOpen</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>i7 8C</td>
+<td style="text-align:right">396.4</td>
+<td style="text-align:right">563.3</td>
+<td style="text-align:right">729.5</td>
+<td style="text-align:right">1318.8</td>
+<td style="text-align:right">9.39</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>DeepSeek V4.1 Flash</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5090</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">1h 04m</td>
+<td style="text-align:right">$0.29</td>
+</tr>
+<tr>
+<td>GTOpen</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">OOM</td>
+<td style="text-align:right">OOM</td>
+<td style="text-align:right">OOM</td>
+<td style="text-align:right">OOM</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>DeepSeek V4.1 Flash</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">1h 04m</td>
+<td style="text-align:right">$0.29</td>
+</tr>
+<tr>
+<td>DeepSeek V4.1 Flash</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>i7 8C</td>
+<td style="text-align:right">205.390</td>
+<td style="text-align:right">266.986</td>
+<td style="text-align:right">328.934</td>
+<td style="text-align:right">DNF</td>
+<td style="text-align:right">10.24</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">1h 04m</td>
+<td style="text-align:right">$0.29</td>
+</tr>
+<tr>
+<td>TexasSolver</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>i7 4T</td>
+<td style="text-align:right">610.807</td>
+<td style="text-align:right">841.170</td>
+<td style="text-align:right">1149.810</td>
+<td style="text-align:right">DNF</td>
+<td style="text-align:right">13.61</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>TexasSolver</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>i7 8T</td>
+<td style="text-align:right">OOM</td>
+<td style="text-align:right">OOM</td>
+<td style="text-align:right">OOM</td>
+<td style="text-align:right">OOM</td>
+<td style="text-align:right">14.61</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+</tbody></table></div>
+<h2>SB003 — three-bet pot</h2>
+<p>BTN vs BB · A♠K♦7♠ · 20 BB pot · 90 BB effective stack remaining · 1 bet/raise size: 50% of pot</p>
+<div class="table-wrap"><table class="benchmark" id="SB003" data-default-sort="8" aria-label="SB003 results">
+<thead><tr>
+<th scope="col" data-label="Solver/model" data-kind="text">Solver/model</th>
+<th scope="col" data-label="Type" data-kind="text">Type</th>
+<th scope="col" data-label="Harness" data-kind="text">Harness</th>
+<th scope="col" data-label="Reasoning" data-kind="text">Reasoning</th>
+<th scope="col" data-label="Hardware" data-kind="text">Hardware</th>
+<th scope="col" data-label="1% (s)" data-kind="number" class="numeric">1%<br>(s)</th>
+<th scope="col" data-label="0.5% (s)" data-kind="number" class="numeric">0.5%<br>(s)</th>
+<th scope="col" data-label="0.3% (s)" data-kind="number" class="numeric">0.3%<br>(s)</th>
+<th scope="col" data-label="0.1% (s)" data-kind="number" class="numeric">0.1%<br>(s)</th>
+<th scope="col" data-label="Peak RAM (GiB)" data-kind="number" class="numeric">Peak RAM<br>(GiB)</th>
+<th scope="col" data-label="Peak VRAM (GiB)" data-kind="number" class="numeric">Peak VRAM<br>(GiB)</th>
+<th scope="col" data-label="Agent runtime" data-kind="duration" class="numeric">Agent<br>runtime</th>
+<th scope="col" data-label="Est. development/API cost (USD)" data-kind="cost" class="numeric">Est. dev/API<br>cost (USD)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>GPT-6.2 Sol</td>
+<td>AI</td>
+<td>Codex CLI</td>
+<td>Extra high</td>
+<td>RTX 5090</td>
+<td style="text-align:right">0.105</td>
+<td style="text-align:right">0.105</td>
+<td style="text-align:right">0.137</td>
+<td style="text-align:right">0.262</td>
+<td style="text-align:right">0.28</td>
+<td style="text-align:right">0.86</td>
+<td style="text-align:right">1h 14m</td>
+<td style="text-align:right">$5.90</td>
+</tr>
+<tr>
+<td>Claude Opus 5.5</td>
+<td>AI</td>
+<td>Claude Code</td>
+<td>Extra high</td>
+<td>RTX 5090</td>
+<td style="text-align:right">0.087</td>
+<td style="text-align:right">0.129</td>
+<td style="text-align:right">0.159</td>
+<td style="text-align:right">0.286</td>
+<td style="text-align:right">0.18</td>
+<td style="text-align:right">0.88</td>
+<td style="text-align:right">1h 38m</td>
+<td style="text-align:right">$22.73</td>
+</tr>
+<tr>
+<td>Gemini 4 Neon</td>
+<td>AI</td>
+<td>Antigravity</td>
+<td>High</td>
+<td>RTX 5090</td>
+<td style="text-align:right">0.144</td>
+<td style="text-align:right">0.193</td>
+<td style="text-align:right">0.291</td>
+<td style="text-align:right">0.471</td>
+<td style="text-align:right">0.31</td>
+<td style="text-align:right">0.73</td>
+<td style="text-align:right">1h 50m</td>
+<td style="text-align:right">$15.33</td>
+</tr>
+<tr>
+<td>GPT-6.2 Sol</td>
+<td>AI</td>
+<td>Codex CLI</td>
+<td>Extra high</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">0.221</td>
+<td style="text-align:right">0.220</td>
+<td style="text-align:right">0.288</td>
+<td style="text-align:right">0.556</td>
+<td style="text-align:right">0.28</td>
+<td style="text-align:right">0.51</td>
+<td style="text-align:right">1h 14m</td>
+<td style="text-align:right">$5.90</td>
+</tr>
+<tr>
+<td>Claude Opus 5.5</td>
+<td>AI</td>
+<td>Claude Code</td>
+<td>Extra high</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">0.241</td>
+<td style="text-align:right">0.355</td>
+<td style="text-align:right">0.440</td>
+<td style="text-align:right">0.789</td>
+<td style="text-align:right">0.18</td>
+<td style="text-align:right">0.53</td>
+<td style="text-align:right">1h 38m</td>
+<td style="text-align:right">$22.73</td>
+</tr>
+<tr>
+<td>GTOpen</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>RTX 5090</td>
+<td style="text-align:right">0.3</td>
+<td style="text-align:right">0.4</td>
+<td style="text-align:right">0.5</td>
+<td style="text-align:right">1.0</td>
+<td style="text-align:right">1.17</td>
+<td style="text-align:right">1.56</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>Gemini 4 Neon</td>
+<td>AI</td>
+<td>Antigravity</td>
+<td>High</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">0.505</td>
+<td style="text-align:right">0.692</td>
+<td style="text-align:right">0.907</td>
+<td style="text-align:right">1.607</td>
+<td style="text-align:right">0.31</td>
+<td style="text-align:right">0.34</td>
+<td style="text-align:right">1h 50m</td>
+<td style="text-align:right">$15.33</td>
+</tr>
+<tr>
+<td>Amazon Ergo 1.0</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">1.0</td>
+<td style="text-align:right">1.3</td>
+<td style="text-align:right">1.7</td>
+<td style="text-align:right">3.2</td>
+<td style="text-align:right">0.55</td>
+<td style="text-align:right">0.68</td>
+<td style="text-align:right">2h 21m</td>
+<td style="text-align:right">$4.25</td>
+</tr>
+<tr>
+<td>GTOpen</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">1.0</td>
+<td style="text-align:right">1.5</td>
+<td style="text-align:right">2.0</td>
+<td style="text-align:right">3.8</td>
+<td style="text-align:right">1.18</td>
+<td style="text-align:right">1.21</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>b-inary/postflop-solver</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>i7 8C</td>
+<td style="text-align:right">4.132</td>
+<td style="text-align:right">4.719</td>
+<td style="text-align:right">6.491</td>
+<td style="text-align:right">12.423</td>
+<td style="text-align:right">0.22</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>DeepSeek V4.1 Flash (isolated)</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>i7 8C</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">21.900</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">1h 04m</td>
+<td style="text-align:right">$0.29</td>
+</tr>
+<tr>
+<td>GTOpen</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>i7 8C</td>
+<td style="text-align:right">8.4</td>
+<td style="text-align:right">12.4</td>
+<td style="text-align:right">15.1</td>
+<td style="text-align:right">29.6</td>
+<td style="text-align:right">0.58</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr class="provisional">
+<td>MiniMax M4*</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">5.344</td>
+<td style="text-align:right">8.539</td>
+<td style="text-align:right">12.536</td>
+<td style="text-align:right">32.525</td>
+<td style="text-align:right">0.18</td>
+<td style="text-align:right">0.79</td>
+<td style="text-align:right">2h 47m</td>
+<td style="text-align:right">$4.27</td>
+</tr>
+<tr>
+<td>TexasSolver</td>
+<td>Open source</td>
+<td>—</td>
+<td>—</td>
+<td>i7 8C</td>
+<td style="text-align:right">12.573</td>
+<td style="text-align:right">19.393</td>
+<td style="text-align:right">28.551</td>
+<td style="text-align:right">72.131</td>
+<td style="text-align:right">0.58</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>DeepSeek V4.1 Flash</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5090</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">1h 04m</td>
+<td style="text-align:right">$0.29</td>
+</tr>
+<tr>
+<td>DeepSeek V4.1 Flash</td>
+<td>AI</td>
+<td>Pi</td>
+<td>Max</td>
+<td>RTX 5060 Ti</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/I</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">N/A</td>
+<td style="text-align:right">1h 04m</td>
+<td style="text-align:right">$0.29</td>
+</tr>
+</tbody></table></div>
+<p class="small-note">* MiniMax M4: provisional solver-reported results; checkpoint times include setup. Final policies were not verified and root EVs differ from reference values.</p>
+<p class="small-note">Times are seconds to the first recorded exploitability checkpoint. Verification methods and process wall times are in the methodology. RTX 5090 times are five-run medians. DNF = target not reached; OOM = out of memory; N/I = no GPU implementation; N/A = not applicable; — = not recorded. 8C = allocated CPU cores; T = solver threads.</p>
+<p class="small-note">Peak RAM is process RSS; peak VRAM is sampled device memory. Agent runtime is the elapsed span of relevant archived session events. Development/API cost is per session: estimated for the original four entrants and provider-reported for Ergo and MiniMax.</p>
+<p class="small-note">DeepSeek SB003 timings use the isolated run. Ergo and MiniMax were tested on RTX 5060 Ti only.</p>
+<h2>External commercial reference (as measured by Lucid)</h2>
+<div class="table-wrap"><table class="benchmark" id="commercial" data-default-sort="4" aria-label="commercial results">
+<thead><tr>
+<th scope="col" data-label="Solver" data-kind="text">Solver</th>
+<th scope="col" data-label="Hardware" data-kind="text">Hardware</th>
+<th scope="col" data-label="0.5% (s)" data-kind="number" class="numeric">0.5% (s)</th>
+<th scope="col" data-label="0.3% (s)" data-kind="number" class="numeric">0.3% (s)</th>
+<th scope="col" data-label="0.1% (s)" data-kind="number" class="numeric">0.1% (s)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Lucid MAX</td>
+<td>Consumer GPU, exact model undisclosed</td>
+<td style="text-align:right">0.73</td>
+<td style="text-align:right">1.0</td>
+<td style="text-align:right">2.2</td>
+</tr>
+<tr>
+<td>PioSOLVER 2 Edge v2.0.8</td>
+<td>AMD EPYC 9454P</td>
+<td style="text-align:right">69</td>
+<td style="text-align:right">80</td>
+<td style="text-align:right">137</td>
+</tr>
+</tbody></table></div>
+<p>Source: <a href="https://lucidpoker.com/max-whitepaper">Lucid white paper</a>, SB001 flop and nominal stack depth. Pio v2.0.8: one solve; Lucid: three-run mean. Pio v3 was not tested. Exact benchmark equivalence has not been established.</p>
+<h2>Validation</h2>
+<p>Across 5,166 matched hand EV comparisons against GTO+, mean absolute differences by solver/game ranged from 0.0011 to 0.0054 BB; the largest individual difference was 0.0697 BB. The comparison is approximate: GTO+ rounds two SB001 raises to 37 and 76 BB, and SB001 BTN reference EVs are conditional on a BB check. <a href="https://github.com/GTOSolve/benchmark/blob/main/METHODOLOGY.md" data-local-doc="METHODOLOGY.md">Methodology</a> includes verification methods, iteration counts, export sizes, agent prompts and development costs.</p>
+<h2>Further information</h2>
+<p><a href="https://github.com/GTOSolve/benchmark/blob/main/METHODOLOGY.md" data-local-doc="METHODOLOGY.md">Methodology</a> · <a href="SB001.json">SB001 specification</a> · <a href="SB003.json">SB003 specification</a> · <a href="results.csv">Machine-readable results</a> · <a href="https://github.com/GTOSolve/benchmark/blob/main/CHANGELOG.md" data-local-doc="CHANGELOG.md">Changelog</a></p>
+<p>Feedback, comparable submissions and research enquiries are welcome at <a href="mailto:research@gtosolve.com">research@gtosolve.com</a> or via <a href="https://github.com/GTOSolve/benchmark/issues">GitHub issues</a>.</p>
+<p class="small-note">Original game specifications, published aggregate data and original methodology text: <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Third-party material, branding, website software, solver implementations and unpublished research are excluded. Attribute GTOSolve Bench v0.1 (2026), <a href="https://gtosolve.com">gtosolve.com</a>; link the licence and indicate changes.</p>
+</main>
+<script>
+(function () {
+  'use strict';
+  if (location.protocol === 'file:') document.querySelectorAll('[data-local-doc]').forEach(a => a.href = a.dataset.localDoc);
+  const missing = new Set(['—','N/A','N/I','OOM','DNF']);
+  const collator = new Intl.Collator('en', {numeric:true,sensitivity:'base'});
+  function numberValue(text, kind) {
+    if (missing.has(text)) return null;
+    if (kind === 'duration') {
+      const m = text.match(/^(\d+)h\s+(\d+)m$/); return m ? Number(m[1])*60+Number(m[2]) : null;
+    }
+    const n = Number(text.replace(/[$,%]/g,'')); return Number.isFinite(n)?n:null;
+  }
+  document.querySelectorAll('table.benchmark').forEach(table => {
+    const heads = [...table.tHead.rows[0].cells], rows = [...table.tBodies[0].rows];
+    const data = rows.map(row => [...row.cells].map(cell => cell.textContent.trim()));
+    const kinds = heads.map(h=>h.dataset.kind);
+    const defaultColumn = Number(table.dataset.defaultSort); let column=defaultColumn, direction=1;
+    const filters=[], indicators=[];
+    const toolbar = document.createElement('div'); toolbar.className='table-controls';
+    const reset=document.createElement('button'); reset.type='button'; reset.textContent='Reset filters & sort';
+    toolbar.append(reset); table.parentElement.before(toolbar);
+    const filterRow=table.tHead.insertRow(); filterRow.className='filter-row';
+    heads.forEach((head,i)=>{
+      const button=document.createElement('button'); button.type='button'; button.className='sort-button';
+      const label=document.createElement('span'); while(head.firstChild)label.append(head.firstChild);
+      const arrow=document.createElement('span'); arrow.className='sort-indicator'; arrow.setAttribute('aria-hidden','true'); indicators.push(arrow);
+      button.append(label,arrow); head.append(button); button.setAttribute('aria-label','Sort by '+head.dataset.label);
+      button.addEventListener('click',()=>{if(column===i) direction*=-1;else{column=i;direction=1;} update();});
+      const th=document.createElement('th'); const kind=kinds[i]; let field;
+      if(kind==='text'){
+        field=document.createElement('select'); const all=document.createElement('option'); all.value=''; all.textContent='All';field.append(all);
+        [...new Set(data.map(r=>r[i]))].sort(collator.compare).forEach(v=>{const opt=document.createElement('option');opt.value=v;opt.textContent=v;field.append(opt);});
+      }else{
+        field=document.createElement('input');field.type='text'; field.placeholder='All';field.autocomplete='off';
+        field.title=kind==='duration'?'Enter text or a comparison in minutes, e.g. <120':'Enter text or a numeric comparison, e.g. <=10';
+      }
+      field.setAttribute('aria-label','Filter '+head.dataset.label); filters.push(field);th.append(field);filterRow.append(th);
+      field.addEventListener('input',update);field.addEventListener('change',update);
+    });
+    function matches(value,kind,filter){
+      if(!filter)return true;if(kind==='text')return value===filter;
+      const comparison=filter.match(/^(<=|>=|<|>|=|≤|≥)\s*\$?(-?\d+(?:\.\d+)?)$/);
+      if(comparison){const n=numberValue(value,kind),target=Number(comparison[2]);if(n===null)return false;switch(comparison[1]){case '<':return n<target;case '>':return n>target;case '<=':case '≤':return n<=target;case '>=':case '≥':return n>=target;default:return n===target;}}
+      return value.toLowerCase().includes(filter.toLowerCase());
+    }
+    function update(){
+      heads.forEach((h,i)=>{h.setAttribute('aria-sort',i===column?(direction===1?'ascending':'descending'):'none');indicators[i].textContent=i===column?(direction===1?'↑':'↓'):'↕';});
+      const indices=rows.map((_,i)=>i);
+      indices.sort((a,b)=>{const v=data[a][column],w=data[b][column],kind=kinds[column];if(kind!=='text'){
+        const x=numberValue(v,kind),y=numberValue(w,kind);if(x===null&&y!==null)return 1;if(x!==null&&y===null)return -1;if(x===null&&y===null)return a-b;return direction*(x-y)||a-b;
+      }return direction*collator.compare(v,w)||a-b;});
+      indices.forEach(i=>{const show=filters.every((f,j)=>matches(data[i][j],kinds[j],f.value.trim()));rows[i].hidden=!show;table.tBodies[0].append(rows[i]);});
+    }
+    reset.addEventListener('click',()=>{filters.forEach(f=>f.value='');column=defaultColumn;direction=1;update();});update();
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,417 @@
+dataset,benchmark,solver,entrant_type,harness,reasoning,hardware,metric,value,unit,status,notes
+controlled_timing,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,time_to_1.0_pct,1.950,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,time_to_0.5_pct,2.515,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,time_to_0.3_pct,3.079,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,time_to_0.1_pct,6.173,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,time_to_1.0_pct,3.713,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,time_to_0.5_pct,4.633,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,time_to_0.3_pct,5.549,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,time_to_0.1_pct,9.757,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,time_to_1.0_pct,3.271,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,time_to_0.5_pct,4.150,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,time_to_0.3_pct,5.410,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,time_to_0.1_pct,10.548,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,time_to_1.0_pct,8.524,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,time_to_0.5_pct,10.986,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,time_to_0.3_pct,13.445,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,time_to_0.1_pct,26.912,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,time_to_1.0_pct,12.564,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,time_to_0.5_pct,15.056,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,time_to_0.3_pct,18.984,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,time_to_0.1_pct,33.713,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,RTX 5090,time_to_1.0_pct,11.5,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,RTX 5090,time_to_0.5_pct,16.3,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,RTX 5090,time_to_0.3_pct,21.1,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,RTX 5090,time_to_0.1_pct,38.3,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,time_to_1.0_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,time_to_0.5_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,time_to_0.3_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,time_to_0.1_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,time_to_1.0_pct,12.882,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,time_to_0.5_pct,16.343,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,time_to_0.3_pct,21.317,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,time_to_0.1_pct,41.612,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,RTX 5060 Ti,time_to_1.0_pct,,s,OOM,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,RTX 5060 Ti,time_to_0.5_pct,,s,OOM,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,RTX 5060 Ti,time_to_0.3_pct,,s,OOM,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,RTX 5060 Ti,time_to_0.1_pct,,s,OOM,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,time_to_1.0_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,time_to_0.5_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,time_to_0.3_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,time_to_0.1_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB001,b-inary/postflop-solver,Open source,,,i7 8C,time_to_1.0_pct,118.267,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,b-inary/postflop-solver,Open source,,,i7 8C,time_to_0.5_pct,162.930,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,b-inary/postflop-solver,Open source,,,i7 8C,time_to_0.3_pct,207.831,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,b-inary/postflop-solver,Open source,,,i7 8C,time_to_0.1_pct,463.214,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,i7 8C,time_to_1.0_pct,396.4,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,i7 8C,time_to_0.5_pct,563.3,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,i7 8C,time_to_0.3_pct,729.5,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,GTOpen,Open source,,,i7 8C,time_to_0.1_pct,1318.8,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,i7 8C,time_to_1.0_pct,205.390,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,i7 8C,time_to_0.5_pct,266.986,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,i7 8C,time_to_0.3_pct,328.934,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,i7 8C,time_to_0.1_pct,,s,DNF,Solve checkpoint; see methodology
+controlled_timing,SB001,TexasSolver,Open source,,,i7 4T,time_to_1.0_pct,610.807,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,TexasSolver,Open source,,,i7 4T,time_to_0.5_pct,841.170,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,TexasSolver,Open source,,,i7 4T,time_to_0.3_pct,1149.810,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB001,TexasSolver,Open source,,,i7 4T,time_to_0.1_pct,,s,DNF,Solve checkpoint; see methodology
+controlled_timing,SB001,TexasSolver,Open source,,,i7 8T,time_to_1.0_pct,,s,OOM,Solve checkpoint; see methodology
+controlled_timing,SB001,TexasSolver,Open source,,,i7 8T,time_to_0.5_pct,,s,OOM,Solve checkpoint; see methodology
+controlled_timing,SB001,TexasSolver,Open source,,,i7 8T,time_to_0.3_pct,,s,OOM,Solve checkpoint; see methodology
+controlled_timing,SB001,TexasSolver,Open source,,,i7 8T,time_to_0.1_pct,,s,OOM,Solve checkpoint; see methodology
+controlled_timing,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,time_to_1.0_pct,0.105,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,time_to_0.5_pct,0.105,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,time_to_0.3_pct,0.137,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,time_to_0.1_pct,0.262,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,time_to_1.0_pct,0.087,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,time_to_0.5_pct,0.129,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,time_to_0.3_pct,0.159,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,time_to_0.1_pct,0.286,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,time_to_1.0_pct,0.144,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,time_to_0.5_pct,0.193,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,time_to_0.3_pct,0.291,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,time_to_0.1_pct,0.471,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,time_to_1.0_pct,0.221,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,time_to_0.5_pct,0.220,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,time_to_0.3_pct,0.288,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,time_to_0.1_pct,0.556,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,time_to_1.0_pct,0.241,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,time_to_0.5_pct,0.355,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,time_to_0.3_pct,0.440,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,time_to_0.1_pct,0.789,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,RTX 5090,time_to_1.0_pct,0.3,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,RTX 5090,time_to_0.5_pct,0.4,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,RTX 5090,time_to_0.3_pct,0.5,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,RTX 5090,time_to_0.1_pct,1.0,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,time_to_1.0_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,time_to_0.5_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,time_to_0.3_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,time_to_0.1_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,time_to_1.0_pct,0.505,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,time_to_0.5_pct,0.692,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,time_to_0.3_pct,0.907,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,time_to_0.1_pct,1.607,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,RTX 5060 Ti,time_to_1.0_pct,1.0,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,RTX 5060 Ti,time_to_0.5_pct,1.5,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,RTX 5060 Ti,time_to_0.3_pct,2.0,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,RTX 5060 Ti,time_to_0.1_pct,3.8,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,time_to_1.0_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,time_to_0.5_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,time_to_0.3_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,time_to_0.1_pct,,s,N/I,Solve checkpoint; see methodology
+controlled_timing,SB003,b-inary/postflop-solver,Open source,,,i7 8C,time_to_1.0_pct,4.132,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,b-inary/postflop-solver,Open source,,,i7 8C,time_to_0.5_pct,4.719,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,b-inary/postflop-solver,Open source,,,i7 8C,time_to_0.3_pct,6.491,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,b-inary/postflop-solver,Open source,,,i7 8C,time_to_0.1_pct,12.423,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash (isolated),AI,Pi,Max,i7 8C,time_to_1.0_pct,,s,not_recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash (isolated),AI,Pi,Max,i7 8C,time_to_0.5_pct,,s,not_recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash (isolated),AI,Pi,Max,i7 8C,time_to_0.3_pct,,s,not_recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash (isolated),AI,Pi,Max,i7 8C,time_to_0.1_pct,21.900,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,i7 8C,time_to_1.0_pct,8.4,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,i7 8C,time_to_0.5_pct,12.4,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,i7 8C,time_to_0.3_pct,15.1,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,GTOpen,Open source,,,i7 8C,time_to_0.1_pct,29.6,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash (concurrent),AI,Pi,Max,i7 8C,time_to_1.0_pct,11.577,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash (concurrent),AI,Pi,Max,i7 8C,time_to_0.5_pct,17.382,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash (concurrent),AI,Pi,Max,i7 8C,time_to_0.3_pct,21.273,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,DeepSeek V4.1 Flash (concurrent),AI,Pi,Max,i7 8C,time_to_0.1_pct,41.764,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,TexasSolver,Open source,,,i7 8C,time_to_1.0_pct,12.573,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,TexasSolver,Open source,,,i7 8C,time_to_0.5_pct,19.393,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,TexasSolver,Open source,,,i7 8C,time_to_0.3_pct,28.551,s,recorded,Solve checkpoint; see methodology
+controlled_timing,SB003,TexasSolver,Open source,,,i7 8C,time_to_0.1_pct,72.131,s,recorded,Solve checkpoint; see methodology
+external_reference,SB001,Lucid MAX,Commercial,,,"Consumer GPU, exact model undisclosed",time_to_0.5_pct,0.73,s,external_not_ranked,As measured by Lucid (three-run mean); equivalence not established.
+external_reference,SB001,Lucid MAX,Commercial,,,"Consumer GPU, exact model undisclosed",time_to_0.3_pct,1.0,s,external_not_ranked,As measured by Lucid (three-run mean); equivalence not established.
+external_reference,SB001,Lucid MAX,Commercial,,,"Consumer GPU, exact model undisclosed",time_to_0.1_pct,2.2,s,external_not_ranked,As measured by Lucid (three-run mean); equivalence not established.
+external_reference,SB001,PioSOLVER 2 Edge v2.0.8,Commercial,,,AMD EPYC 9454P,time_to_0.5_pct,69,s,external_not_ranked,As measured by Lucid (one solve); Pio v3 not tested; equivalence not established.
+external_reference,SB001,PioSOLVER 2 Edge v2.0.8,Commercial,,,AMD EPYC 9454P,time_to_0.3_pct,80,s,external_not_ranked,As measured by Lucid (one solve); Pio v3 not tested; equivalence not established.
+external_reference,SB001,PioSOLVER 2 Edge v2.0.8,Commercial,,,AMD EPYC 9454P,time_to_0.1_pct,137,s,external_not_ranked,As measured by Lucid (one solve); Pio v3 not tested; equivalence not established.
+representative_verification,SB001,GPT-6.2 Sol,,,,RTX 5090,exploitability_pct_of_pot,0.096474,percent,export_recheck,Separate CPU verifier
+representative_verification,SB003,GPT-6.2 Sol,,,,RTX 5090,exploitability_pct_of_pot,0.097213,percent,export_recheck,Separate CPU verifier
+representative_verification,SB001,Gemini 4 Neon,,,,RTX 5090,exploitability_pct_of_pot,0.098912,percent,export_recheck,Separate CPU verifier
+representative_verification,SB003,Gemini 4 Neon,,,,RTX 5090,exploitability_pct_of_pot,0.096293,percent,export_recheck,Separate CPU verifier
+representative_verification,SB001,Claude Opus 5.5,,,,RTX 5090,exploitability_pct_of_pot,0.099575,percent,export_recheck,b-inary best-response verifier
+representative_verification,SB003,Claude Opus 5.5,,,,RTX 5090,exploitability_pct_of_pot,0.098599,percent,export_recheck,b-inary best-response verifier
+representative_verification,SB001,GTOpen,,,,RTX 5090,exploitability_pct_of_pot,0.099312,percent,export_recheck,Same-library recomputation and structural audit
+representative_verification,SB003,GTOpen,,,,RTX 5090,exploitability_pct_of_pot,0.096689,percent,export_recheck,Same-library recomputation and structural audit
+representative_verification,SB001,DeepSeek V4.1 Flash,,,,i7 8C,exploitability_pct_of_pot,0.169470,percent,internal,Solver-reported / same-solver export recheck (internal)
+representative_verification,SB003,DeepSeek V4.1 Flash (concurrent),,,,i7 8C,exploitability_pct_of_pot,0.090130,percent,export_recheck,Solver-reported / same-solver export recheck (export)
+development_usage,,GPT-6.2 Sol,AI,Codex CLI,Extra high,,fresh_input_tokens,238108,tokens,reconciled,
+development_usage,,GPT-6.2 Sol,AI,Codex CLI,Extra high,,cache_read_tokens,35323648,tokens,reconciled,
+development_usage,,GPT-6.2 Sol,AI,Codex CLI,Extra high,,cache_write_tokens,0,tokens,reconciled,
+development_usage,,GPT-6.2 Sol,AI,Codex CLI,Extra high,,output_tokens,189156,tokens,reconciled,
+development_usage,,GPT-6.2 Sol,AI,Codex CLI,Extra high,,api_equivalent_cost,5.90014080,USD,estimated,Once per submitted development session; see reference tariffs
+development_usage,,Claude Opus 5.5,AI,Claude Code,Extra high,,fresh_input_tokens,434,tokens,reconciled,
+development_usage,,Claude Opus 5.5,AI,Claude Code,Extra high,,cache_read_tokens,45332746,tokens,reconciled,
+development_usage,,Claude Opus 5.5,AI,Claude Code,Extra high,,cache_write_tokens,633694,tokens,reconciled,
+development_usage,,Claude Opus 5.5,AI,Claude Code,Extra high,,output_tokens,429427,tokens,reconciled,
+development_usage,,Claude Opus 5.5,AI,Claude Code,Extra high,,api_equivalent_cost,22.72637720,USD,estimated,Once per submitted development session; see reference tariffs
+development_usage,,Gemini 4 Neon,AI,Antigravity,High,,fresh_input_tokens,1094433,tokens,reconciled,
+development_usage,,Gemini 4 Neon,AI,Antigravity,High,,cache_read_tokens,32848437,tokens,reconciled,
+development_usage,,Gemini 4 Neon,AI,Antigravity,High,,cache_write_tokens,,tokens,not_reported,
+development_usage,,Gemini 4 Neon,AI,Antigravity,High,,output_tokens,474359,tokens,reconciled,
+development_usage,,Gemini 4 Neon,AI,Antigravity,High,,api_equivalent_cost,15.32594955,USD,estimated,Once per submitted development session; see reference tariffs
+development_usage,,DeepSeek V4.1 Flash,AI,Pi,Max,,fresh_input_tokens,343430,tokens,reconciled,
+development_usage,,DeepSeek V4.1 Flash,AI,Pi,Max,,cache_read_tokens,25864320,tokens,reconciled,
+development_usage,,DeepSeek V4.1 Flash,AI,Pi,Max,,cache_write_tokens,0,tokens,reconciled,
+development_usage,,DeepSeek V4.1 Flash,AI,Pi,Max,,output_tokens,270361,tokens,reconciled,
+development_usage,,DeepSeek V4.1 Flash,AI,Pi,Max,,api_equivalent_cost,0.29132406,USD,estimated,Once per submitted development session; see reference tariffs
+resource_usage,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,peak_host_rss,0.34599304,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,peak_device_vram,9.21777344,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,peak_host_rss,2.67731476,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,peak_device_vram,6.25683594,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,peak_host_rss,0.20336533,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,peak_device_vram,6.64160156,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,peak_host_rss,0.34629059,GiB,recorded,Original 0.1% submission; single target-specific execution.
+resource_usage,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,peak_device_vram,8.86523438,GiB,recorded,Original 0.1% submission; single target-specific execution.
+resource_usage,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,peak_host_rss,2.67920898,GiB,recorded,Original 0.1% submission; single target-specific execution.
+resource_usage,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,peak_device_vram,5.81445312,GiB,recorded,Original 0.1% submission; single target-specific execution.
+resource_usage,SB001,GTOpen,Open source,,,RTX 5090,peak_host_rss,15.43206406,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB001,GTOpen,Open source,,,RTX 5090,peak_device_vram,24.22167969,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,peak_host_rss,,GiB,not_applicable,No GPU implementation submitted.
+resource_usage,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,peak_device_vram,,GiB,not_applicable,No GPU implementation submitted.
+resource_usage,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,peak_host_rss,0.20364761,GiB,recorded,Original 0.1% submission; maximum of 2 repeats.
+resource_usage,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,peak_device_vram,6.28906250,GiB,recorded,Original 0.1% submission; maximum of 2 repeats.
+resource_usage,SB001,GTOpen,Open source,,,RTX 5060 Ti,peak_host_rss,,GiB,not_recorded,"OOM; peak not recorded. Requested staging plus arenas 25203.2 MB, not measured use."
+resource_usage,SB001,GTOpen,Open source,,,RTX 5060 Ti,peak_device_vram,,GiB,not_recorded,"OOM; peak not recorded. Requested staging plus arenas 25203.2 MB, not measured use."
+resource_usage,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,peak_host_rss,,GiB,not_applicable,No GPU implementation submitted.
+resource_usage,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,peak_device_vram,,GiB,not_applicable,No GPU implementation submitted.
+resource_usage,SB001,b-inary/postflop-solver,Open source,,,i7 8C,peak_host_rss,5.75724792,GiB,recorded,Original baseline execution.
+resource_usage,SB001,b-inary/postflop-solver,Open source,,,i7 8C,peak_device_vram,,GiB,not_applicable,Original baseline execution.
+resource_usage,SB001,GTOpen,Open source,,,i7 8C,peak_host_rss,9.39097214,GiB,recorded,Original baseline execution.
+resource_usage,SB001,GTOpen,Open source,,,i7 8C,peak_device_vram,,GiB,not_applicable,Original baseline execution.
+resource_usage,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,i7 8C,peak_host_rss,10.23954773,GiB,recorded,Original CPU submission; iteration-capped partial run.
+resource_usage,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,i7 8C,peak_device_vram,,GiB,not_applicable,Original CPU submission; iteration-capped partial run.
+resource_usage,SB001,TexasSolver,Open source,,,i7 4T,peak_host_rss,13.61493683,GiB,recorded,Original baseline execution. Partial run; target not reached.
+resource_usage,SB001,TexasSolver,Open source,,,i7 4T,peak_device_vram,,GiB,not_applicable,Original baseline execution. Partial run; target not reached.
+resource_usage,SB001,TexasSolver,Open source,,,i7 8T,peak_host_rss,14.61078644,GiB,recorded,Original baseline execution. Failed attempt: peak RSS before kill.
+resource_usage,SB001,TexasSolver,Open source,,,i7 8T,peak_device_vram,,GiB,not_applicable,Original baseline execution. Failed attempt: peak RSS before kill.
+resource_usage,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,peak_host_rss,0.27965927,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,peak_device_vram,0.85839844,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,peak_host_rss,0.18355942,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,peak_device_vram,0.88378906,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,peak_host_rss,0.31272888,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,peak_device_vram,0.72558594,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,peak_host_rss,0.28001404,GiB,recorded,Original 0.1% submission; single target-specific execution.
+resource_usage,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,peak_device_vram,0.50585938,GiB,recorded,Original 0.1% submission; single target-specific execution.
+resource_usage,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,peak_host_rss,0.18391037,GiB,recorded,Original 0.1% submission; maximum of 5 repeats.
+resource_usage,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,peak_device_vram,0.53125000,GiB,recorded,Original 0.1% submission; maximum of 5 repeats.
+resource_usage,SB003,GTOpen,Open source,,,RTX 5090,peak_host_rss,1.17205048,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB003,GTOpen,Open source,,,RTX 5090,peak_device_vram,1.55957031,GiB,recorded,Maximum of five 0.1% execution repeats; RSS and sampled device VRAM.
+resource_usage,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,peak_host_rss,,GiB,not_applicable,No GPU implementation submitted.
+resource_usage,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5090,peak_device_vram,,GiB,not_applicable,No GPU implementation submitted.
+resource_usage,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,peak_host_rss,0.31330078,GiB,recorded,Original 0.1% submission; single target-specific execution.
+resource_usage,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,peak_device_vram,0.34375000,GiB,recorded,Original 0.1% submission; single target-specific execution.
+resource_usage,SB003,GTOpen,Open source,,,RTX 5060 Ti,peak_host_rss,1.18164825,GiB,recorded,Original baseline execution.
+resource_usage,SB003,GTOpen,Open source,,,RTX 5060 Ti,peak_device_vram,1.20703125,GiB,recorded,Original baseline execution.
+resource_usage,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,peak_host_rss,,GiB,not_applicable,No GPU implementation submitted.
+resource_usage,SB003,DeepSeek V4.1 Flash,AI,Pi,Max,RTX 5060 Ti,peak_device_vram,,GiB,not_applicable,No GPU implementation submitted.
+resource_usage,SB003,b-inary/postflop-solver,Open source,,,i7 8C,peak_host_rss,0.21758652,GiB,recorded,Original baseline execution.
+resource_usage,SB003,b-inary/postflop-solver,Open source,,,i7 8C,peak_device_vram,,GiB,not_applicable,Original baseline execution.
+resource_usage,SB003,DeepSeek V4.1 Flash (isolated),AI,Pi,Max,i7 8C,peak_host_rss,,GiB,not_recorded,Isolated run peak RSS not separately recorded.
+resource_usage,SB003,DeepSeek V4.1 Flash (isolated),AI,Pi,Max,i7 8C,peak_device_vram,,GiB,not_applicable,Isolated run peak RSS not separately recorded.
+resource_usage,SB003,GTOpen,Open source,,,i7 8C,peak_host_rss,0.57892609,GiB,recorded,Original baseline execution.
+resource_usage,SB003,GTOpen,Open source,,,i7 8C,peak_device_vram,,GiB,not_applicable,Original baseline execution.
+resource_usage,SB003,DeepSeek V4.1 Flash (concurrent),AI,Pi,Max,i7 8C,peak_host_rss,0.62875366,GiB,recorded,Original CPU submission; concurrent run.
+resource_usage,SB003,DeepSeek V4.1 Flash (concurrent),AI,Pi,Max,i7 8C,peak_device_vram,,GiB,not_applicable,Original CPU submission; concurrent run.
+resource_usage,SB003,TexasSolver,Open source,,,i7 8C,peak_host_rss,0.58148575,GiB,recorded,Original baseline execution.
+resource_usage,SB003,TexasSolver,Open source,,,i7 8C,peak_device_vram,,GiB,not_applicable,Original baseline execution.
+convergence_export,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,iterations_to_0.1_pct,230,iterations,recorded,Median of five dedicated 5090 executions; iteration range 230–230.
+convergence_export,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,strategy_export_size,675445254,bytes,recorded,Median of five logged full exports.
+convergence_export,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,iterations_to_0.1_pct,267,iterations,recorded,Median of five dedicated 5090 executions; iteration range 267–267.
+convergence_export,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,strategy_export_size,,bytes,not_recorded,Timed runs did not export; full export byte count not recorded in 5090 logs.
+convergence_export,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,iterations_to_0.1_pct,210,iterations,recorded,Median of five dedicated 5090 executions; iteration range 205–210.
+convergence_export,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,strategy_export_size,792190551,bytes,recorded,Median of five logged full exports.
+convergence_export,SB001,GTOpen,Open source,,,RTX 5090,iterations_to_0.1_pct,400,iterations,recorded,Median of five dedicated 5090 executions; iteration range 400–400.
+convergence_export,SB001,GTOpen,Open source,,,RTX 5090,strategy_export_size,11952800000,bytes,recorded,Median of five logged full exports; GTOpen MB unit as reported. Approximate conversion from 11952.8 reported decimal MB.
+convergence_export,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,iterations_to_0.1_pct,175,iterations,recorded,Median of five dedicated 5090 executions; iteration range 175–175.
+convergence_export,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,strategy_export_size,30932259,bytes,recorded,Median of five logged full exports.
+convergence_export,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,iterations_to_0.1_pct,196,iterations,recorded,Median of five dedicated 5090 executions; iteration range 196–196.
+convergence_export,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,strategy_export_size,,bytes,not_recorded,Timed runs did not export; full export byte count not recorded in 5090 logs.
+convergence_export,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,iterations_to_0.1_pct,190,iterations,recorded,Median of five dedicated 5090 executions; iteration range 185–225.
+convergence_export,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,strategy_export_size,26515566,bytes,recorded,Median of five logged full exports.
+convergence_export,SB003,GTOpen,Open source,,,RTX 5090,iterations_to_0.1_pct,230,iterations,recorded,Median of five dedicated 5090 executions; iteration range 230–230.
+convergence_export,SB003,GTOpen,Open source,,,RTX 5090,strategy_export_size,613500000,bytes,recorded,Median of five logged full exports; GTOpen MB unit as reported. Approximate conversion from 613.5 reported decimal MB.
+convergence_export,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,iterations_to_0.1_pct,230,iterations,recorded,Original target-specific 0.1% run; full export.
+convergence_export,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,strategy_export_size,675445254,bytes,recorded,Original target-specific 0.1% run; full export.
+convergence_export,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,iterations_to_0.1_pct,175,iterations,recorded,Original target-specific 0.1% run; full export.
+convergence_export,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,strategy_export_size,30932259,bytes,recorded,Original target-specific 0.1% run; full export.
+convergence_export,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,iterations_to_0.1_pct,267,iterations,recorded,Median of 2 original timed runs; separate validation export.
+convergence_export,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,strategy_export_size,5830000000,bytes,recorded,Separate full f32 validation export; approximate reported MB (SB001 report: 5.83 GB); not a timed-run export. Approximate conversion from 5830 reported decimal MB.
+convergence_export,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,iterations_to_0.1_pct,196,iterations,recorded,Median of 5 original timed runs; separate validation export.
+convergence_export,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,strategy_export_size,176000000,bytes,recorded,Separate full f32 validation export; approximate reported MB; not a timed-run export. Approximate conversion from 176 reported decimal MB.
+convergence_export,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,iterations_to_0.1_pct,215,iterations,recorded,Original target-specific 0.1% run; full export.
+convergence_export,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,strategy_export_size,797117876,bytes,recorded,Original target-specific 0.1% run; full export.
+convergence_export,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,iterations_to_0.1_pct,185,iterations,recorded,Original target-specific 0.1% run; full export.
+convergence_export,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,strategy_export_size,26669890,bytes,recorded,Original target-specific 0.1% run; full export.
+convergence_export,SB001,b-inary/postflop-solver,Open source,,,i7 8C,iterations_to_0.1_pct,310,iterations,recorded,Original v2 baseline solve log.
+convergence_export,SB001,b-inary/postflop-solver,Open source,,,i7 8C,strategy_export_size,,bytes,not_recorded,No comparable full strategy export size recorded.
+convergence_export,SB003,b-inary/postflop-solver,Open source,,,i7 8C,iterations_to_0.1_pct,220,iterations,recorded,Original v2 baseline solve log.
+convergence_export,SB003,b-inary/postflop-solver,Open source,,,i7 8C,strategy_export_size,,bytes,not_recorded,No comparable full strategy export size recorded.
+convergence_export,SB001,GTOpen,Open source,,,i7 8C,iterations_to_0.1_pct,400,iterations,recorded,Original baseline solve log; full saved strategy size as reported.
+convergence_export,SB001,GTOpen,Open source,,,i7 8C,strategy_export_size,11952800000,bytes,recorded,Original baseline solve log; full saved strategy size as reported. Approximate conversion from 11952.8 reported decimal MB.
+convergence_export,SB003,GTOpen,Open source,,,i7 8C,iterations_to_0.1_pct,230,iterations,recorded,Original baseline solve log; full saved strategy size as reported.
+convergence_export,SB003,GTOpen,Open source,,,i7 8C,strategy_export_size,613500000,bytes,recorded,Original baseline solve log; full saved strategy size as reported. Approximate conversion from 613.5 reported decimal MB.
+convergence_export,SB003,GTOpen,Open source,,,RTX 5060 Ti,iterations_to_0.1_pct,230,iterations,recorded,Original GPU baseline log.
+convergence_export,SB003,GTOpen,Open source,,,RTX 5060 Ti,strategy_export_size,613500000,bytes,recorded,Original GPU baseline log. Approximate conversion from 613.5 reported decimal MB.
+convergence_export,SB003,TexasSolver,Open source,,,i7 8C,iterations_to_0.1_pct,321,iterations,recorded,Original baseline solve log.
+convergence_export,SB003,TexasSolver,Open source,,,i7 8C,strategy_export_size,,bytes,not_recorded,No comparable full strategy export size recorded.
+convergence_export,SB001,TexasSolver,Open source,,,i7 4T,iterations_to_0.1_pct,,iterations,not_reached,25-minute self-imposed cap; last recorded checkpoint 0.192006%.
+convergence_export,SB001,TexasSolver,Open source,,,i7 4T,last_recorded_checkpoint_iteration,191,iterations,recorded,25-minute self-imposed cap; last recorded checkpoint 0.192006%.
+convergence_export,SB001,TexasSolver,Open source,,,i7 4T,strategy_export_size,,bytes,not_recorded,No comparable full strategy export size recorded.
+convergence_export,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,i7 8C,iterations_to_0.1_pct,,iterations,not_reached,Iteration cap; final exploitability 0.16947%.
+convergence_export,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,i7 8C,last_recorded_checkpoint_iteration,250,iterations,recorded,Iteration cap; final exploitability 0.16947%.
+convergence_export,SB001,DeepSeek V4.1 Flash,AI,Pi,Max,i7 8C,strategy_export_size,,bytes,not_recorded,No comparable full strategy export size recorded.
+convergence_export,SB003,DeepSeek V4.1 Flash (isolated),AI,Pi,Max,i7 8C,iterations_to_0.1_pct,220,iterations,recorded,Isolated 21.90 s run; no separate export size recorded.
+convergence_export,SB003,DeepSeek V4.1 Flash (isolated),AI,Pi,Max,i7 8C,strategy_export_size,,bytes,not_recorded,No comparable full strategy export size recorded.
+convergence_export,SB003,DeepSeek V4.1 Flash (concurrent),AI,Pi,Max,i7 8C,iterations_to_0.1_pct,215,iterations,recorded,First qualifying checkpoint in concurrent run.
+convergence_export,SB003,DeepSeek V4.1 Flash (concurrent),AI,Pi,Max,i7 8C,strategy_export_size,69090491,bytes,recorded,"Full export from later iteration 240 in concurrent run, not the first qualifying checkpoint."
+gto_plus_crosscheck,SB001,GPT-6.2 Sol,,,,,matched_hands,1241,hands,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,GPT-6.2 Sol,,,,,mean_abs_ev_difference,0.00112646,BB,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,GPT-6.2 Sol,,,,,max_abs_ev_difference,0.02112928,BB,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,GPT-6.2 Sol,,,,,within_0.01_BB,99.2747784,percent,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,GPT-6.2 Sol,,,,,within_0.1_BB,100.0,percent,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,GPT-6.2 Sol,,,,,btn_mean_abs_bet_frequency_difference,0.70399418,pp,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Gemini 4 Neon,,,,,matched_hands,1241,hands,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Gemini 4 Neon,,,,,mean_abs_ev_difference,0.00218988,BB,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Gemini 4 Neon,,,,,max_abs_ev_difference,0.02968908,BB,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Gemini 4 Neon,,,,,within_0.01_BB,98.06607575,percent,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Gemini 4 Neon,,,,,within_0.1_BB,100.0,percent,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Gemini 4 Neon,,,,,btn_mean_abs_bet_frequency_difference,0.66646485,pp,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Claude Opus 5.5,,,,,matched_hands,1241,hands,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Claude Opus 5.5,,,,,mean_abs_ev_difference,0.00534972,BB,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Claude Opus 5.5,,,,,max_abs_ev_difference,0.06967411,BB,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Claude Opus 5.5,,,,,within_0.01_BB,90.97502015,percent,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Claude Opus 5.5,,,,,within_0.1_BB,100.0,percent,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,Claude Opus 5.5,,,,,btn_mean_abs_bet_frequency_difference,,pp,not_recorded,BTN bet-frequency comparison not recorded.
+gto_plus_crosscheck,SB001,GTOpen,,,,,matched_hands,1241,hands,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,GTOpen,,,,,mean_abs_ev_difference,0.00397463,BB,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,GTOpen,,,,,max_abs_ev_difference,0.03417223,BB,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,GTOpen,,,,,within_0.01_BB,93.71474617,percent,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,GTOpen,,,,,within_0.1_BB,100.0,percent,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB001,GTOpen,,,,,btn_mean_abs_bet_frequency_difference,0.94151323,pp,recorded,GTO+ reported 0.1% target; approximate tree/conditional BTN cross-check.
+gto_plus_crosscheck,SB003,GPT-6.2 Sol,,,,,matched_hands,202,hands,recorded,From retained SB003 comparison CSV; BTN root EV reconstructed from both conditional nodes.
+gto_plus_crosscheck,SB003,GPT-6.2 Sol,,,,,mean_abs_ev_difference,0.00404685,BB,recorded,From retained SB003 comparison CSV; BTN root EV reconstructed from both conditional nodes.
+gto_plus_crosscheck,SB003,GPT-6.2 Sol,,,,,max_abs_ev_difference,0.01715434,BB,recorded,From retained SB003 comparison CSV; BTN root EV reconstructed from both conditional nodes.
+gto_plus_crosscheck,SB003,GPT-6.2 Sol,,,,,within_0.01_BB,93.06930693,percent,recorded,From retained SB003 comparison CSV; BTN root EV reconstructed from both conditional nodes.
+gto_plus_crosscheck,SB003,GPT-6.2 Sol,,,,,within_0.1_BB,100.0,percent,recorded,From retained SB003 comparison CSV; BTN root EV reconstructed from both conditional nodes.
+gto_plus_crosscheck,SB003,GPT-6.2 Sol,,,,,btn_mean_abs_bet_frequency_difference,0.82022766,pp,recorded,BTN after BB check; retained comparison CSV.
+development_usage,,GPT-6.2 Sol,AI,Codex CLI,Extra high,,observed_agent_elapsed_time,4421.549,s,observed_session_span,"UTC 2026-12-04T16:37:29.875Z to 2026-12-04T17:51:11.424Z; first turn-context to last usage event; archive timestamp span, not confirmed process start/exit; completed voluntarily."
+development_usage,,Claude Opus 5.5,AI,Claude Code,Extra high,,observed_agent_elapsed_time,5909.210,s,observed_session_span,"UTC 2026-12-04T14:08:00.127Z to 2026-12-04T15:46:29.337Z; first API-request to last assistant event; archive timestamp span, not confirmed process start/exit; completed voluntarily."
+development_usage,,Gemini 4 Neon,AI,Antigravity,High,,observed_agent_elapsed_time,6573.000,s,observed_session_span,"UTC 2026-12-05T02:35:28Z to 2026-12-05T04:25:01Z; first to last archived usage timestamp; archive timestamp span, not confirmed process start/exit; completed voluntarily."
+development_usage,,DeepSeek V4.1 Flash,AI,Pi,Max,,observed_agent_elapsed_time,3834.991,s,observed_session_span,"UTC 2026-12-04T18:08:24.525Z to 2026-12-04T19:12:19.516Z; first thinking-level event to last message event in official restart; archive timestamp span, not confirmed process start/exit; excludes preliminary DeepSeek attempt; completed voluntarily."
+controlled_timing,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,time_to_1.0_pct,35.2,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+convergence_export,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,iterations_to_1.0_pct,100,iterations,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+representative_verification,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_1.0_pct,0.879,percent,internal,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+controlled_timing,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,time_to_0.5_pct,49.3,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+convergence_export,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.5_pct,140,iterations,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+representative_verification,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.5_pct,0.442,percent,internal,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+controlled_timing,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,time_to_0.3_pct,63.4,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+convergence_export,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.3_pct,180,iterations,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+representative_verification,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.3_pct,0.272,percent,internal,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+controlled_timing,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,time_to_0.1_pct,112.9,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+convergence_export,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.1_pct,320,iterations,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+representative_verification,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.1_pct,0.1,percent,internal,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator. Logged exploitability rounded to 0.1%; see separate export verification.
+resource_usage,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,peak_host_rss,4.31541061,GiB,recorded,Rebuilt no-save execution; separate full-save RSS recorded below.
+resource_usage,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,peak_device_vram,14.80664062,GiB,recorded,"Sampled device VRAM, 1 Hz."
+convergence_export,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,strategy_export_size,647973763,bytes,recorded,Compact SBSTRAT1 zstd export generated from separate full save.
+representative_verification,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.099221093,percent,export_recheck,Separate exact CPU BR on compact export; shared GTOpen tree/evaluator; not third-party Tier 2.
+representative_verification,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,root_ev_oop_bb,-0.817387106,BB,export_recheck,Separate CPU export verification.
+controlled_timing,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,final_solve_only_time,112.9,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+controlled_timing,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,end_to_end_no_export,114.45,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+representative_verification,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,root_ev_ip_bb,0.81738708,BB,export_recheck,Separate CPU export verification.
+resource_usage,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,peak_host_rss_with_full_save,9.61169815,GiB,recorded,Separate full-save execution.
+convergence_export,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,full_save_size,11952807295,bytes,recorded,Separate full GTOpen save; distinct from compact export.
+controlled_timing,SB001,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,end_to_end_with_full_save,141.52,s,recorded,Separate full GTOpen save execution; compact export/compression excluded.
+controlled_timing,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,time_to_1.0_pct,1.0,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+convergence_export,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,iterations_to_1.0_pct,60,iterations,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+representative_verification,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_1.0_pct,0.765,percent,internal,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+controlled_timing,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,time_to_0.5_pct,1.3,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+convergence_export,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.5_pct,80,iterations,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+representative_verification,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.5_pct,0.408,percent,internal,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+controlled_timing,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,time_to_0.3_pct,1.7,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+convergence_export,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.3_pct,100,iterations,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+representative_verification,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.3_pct,0.28,percent,internal,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+controlled_timing,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,time_to_0.1_pct,3.2,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+convergence_export,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.1_pct,190,iterations,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+representative_verification,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.1_pct,0.097,percent,internal,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+resource_usage,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,peak_host_rss,0.54698181,GiB,recorded,Rebuilt no-save execution; separate full-save RSS recorded below.
+resource_usage,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,peak_device_vram,0.67578125,GiB,recorded,"Sampled device VRAM, 1 Hz."
+convergence_export,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,strategy_export_size,36997835,bytes,recorded,Compact SBSTRAT1 zstd export generated from separate full save.
+representative_verification,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.096462658,percent,export_recheck,Separate exact CPU BR on compact export; shared GTOpen tree/evaluator; not third-party Tier 2.
+representative_verification,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,root_ev_oop_bb,3.711714397,BB,export_recheck,Separate CPU export verification.
+controlled_timing,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,final_solve_only_time,3.2,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+controlled_timing,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,end_to_end_no_export,3.54,s,recorded,Rebuilt no-save execution; solver checkpoint; final compact export separately CPU-checked using shared GTOpen tree/evaluator.
+representative_verification,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,root_ev_ip_bb,-3.71171422,BB,export_recheck,Separate CPU export verification.
+resource_usage,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,peak_host_rss_with_full_save,0.77536774,GiB,recorded,Separate full-save execution.
+convergence_export,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,full_save_size,613539622,bytes,recorded,Separate full GTOpen save; distinct from compact export.
+controlled_timing,SB003,Amazon Ergo 1.0,AI,Pi,Max,RTX 5060 Ti,end_to_end_with_full_save,4.5,s,recorded,Separate full GTOpen save execution; compact export/compression excluded.
+development_usage,,Amazon Ergo 1.0,AI,Pi,Max,,fresh_input_tokens,2455941,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,Amazon Ergo 1.0,AI,Pi,Max,,cache_read_tokens,58165184,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,Amazon Ergo 1.0,AI,Pi,Max,,cache_write_tokens,0,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,Amazon Ergo 1.0,AI,Pi,Max,,output_tokens,206564,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,Amazon Ergo 1.0,AI,Pi,Max,,reasoning_tokens,108565,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,Amazon Ergo 1.0,AI,Pi,Max,,total_tokens,60827689,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,Amazon Ergo 1.0,AI,Pi,Max,,provider_reported_api_cost,4.25297442,USD,provider_reported,Sum of official OpenRouter response costs; not independently reconciled invoice; preflight excluded.
+development_usage,,Amazon Ergo 1.0,AI,Pi,Max,,observed_agent_elapsed_time,8449.779,s,observed_session_span,UTC 2026-12-06T02:13:34.593Z to 2026-12-06T04:34:24.372Z; first thinking-level event to last message; not process lifetime; preflight excluded; completed voluntarily.
+development_usage,,Amazon Ergo 1.0,AI,Pi,Max,,response_count,202,responses,reconciled,Unique official response IDs; preflight excluded.
+controlled_timing,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,time_to_1.0_pct,5.344,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+convergence_export,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,iterations_to_1.0_pct,260,iterations,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+representative_verification,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_1.0_pct,0.969935,percent,internal,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+controlled_timing,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,time_to_0.5_pct,8.539,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+convergence_export,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.5_pct,420,iterations,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+representative_verification,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.5_pct,0.482668,percent,internal,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+controlled_timing,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,time_to_0.3_pct,12.536,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+convergence_export,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.3_pct,620,iterations,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+representative_verification,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.3_pct,0.296943,percent,internal,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+controlled_timing,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,time_to_0.1_pct,32.525,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+convergence_export,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.1_pct,1620,iterations,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+representative_verification,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.1_pct,0.099747,percent,internal,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+resource_usage,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,peak_host_rss,0.18027115,GiB,recorded,No final export; provisional solve.
+resource_usage,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,peak_device_vram,0.79101562,GiB,recorded,Separate sampled resource run; provisional solve.
+convergence_export,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,strategy_export_size,,bytes,not_recorded,Final policy not retained.
+representative_verification,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.099747,percent,internal,Tier 0; final strategy not independently checked; root EV discrepancy.
+representative_verification,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,root_ev_oop_bb,4.900471,BB,provisional_not_ranked,Reported root EV differs materially from canonical reference.
+controlled_timing,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,final_solve_only_time,32.369,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+controlled_timing,SB003,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,end_to_end_no_export,32.525,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+controlled_timing,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,time_to_1.0_pct,113.367,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+convergence_export,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,iterations_to_1.0_pct,420,iterations,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+representative_verification,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_1.0_pct,0.916765,percent,internal,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+controlled_timing,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,time_to_0.5_pct,178.038,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+convergence_export,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.5_pct,660,iterations,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+representative_verification,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.5_pct,0.494053,percent,internal,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+controlled_timing,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,time_to_0.3_pct,253.51,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+convergence_export,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.3_pct,940,iterations,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+representative_verification,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.3_pct,0.282661,percent,internal,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+controlled_timing,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,time_to_0.1_pct,598.496,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+convergence_export,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,iterations_to_0.1_pct,2220,iterations,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+representative_verification,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,solver_reported_exploitability_at_0.1_pct,0.098855,percent,internal,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+resource_usage,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,peak_host_rss,0.18135834,GiB,recorded,No final export; provisional solve.
+resource_usage,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,peak_device_vram,11.75390625,GiB,recorded,Separate sampled resource run; provisional solve.
+convergence_export,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,strategy_export_size,,bytes,not_recorded,Final policy not retained.
+representative_verification,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.098855,percent,internal,Tier 0; final strategy not independently checked; root EV discrepancy.
+representative_verification,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,root_ev_oop_bb,-1.058297,BB,provisional_not_ranked,Reported root EV differs materially from canonical reference.
+controlled_timing,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,final_solve_only_time,598.261,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+controlled_timing,SB001,MiniMax M4,AI,Pi,Max,RTX 5060 Ti,end_to_end_no_export,598.496,s,provisional_not_ranked,Solver-reported checkpoint includes setup; final policy not verified; root EV discrepancy; not ranked.
+development_usage,,MiniMax M4,AI,Pi,Max,,fresh_input_tokens,490879,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,MiniMax M4,AI,Pi,Max,,cache_read_tokens,54532520,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,MiniMax M4,AI,Pi,Max,,cache_write_tokens,0,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,MiniMax M4,AI,Pi,Max,,output_tokens,370081,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,MiniMax M4,AI,Pi,Max,,reasoning_tokens,246812,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,MiniMax M4,AI,Pi,Max,,total_tokens,55393480,tokens,reconciled,Sum of unique official provider usage records; reasoning may be included in output.
+development_usage,,MiniMax M4,AI,Pi,Max,,provider_reported_api_cost,4.2665803,USD,provider_reported,Sum of official OpenRouter response costs; not independently reconciled invoice; preflight excluded.
+development_usage,,MiniMax M4,AI,Pi,Max,,observed_agent_elapsed_time,10022.268,s,observed_session_span,UTC 2026-12-05T14:46:28.295Z to 2026-12-05T17:33:30.563Z; first thinking-level event to last message; not process lifetime; preflight excluded; completed voluntarily.
+development_usage,,MiniMax M4,AI,Pi,Max,,response_count,185,responses,reconciled,Unique official response IDs; preflight excluded.
+process_wall_time,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,process_wall_time_at_0.1_pct,10.88,s,recorded,Median of five GNU time logs; full export excluded; verification separate.
+process_wall_time,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5090,process_wall_time_at_0.1_pct,0.51,s,recorded,Median of five GNU time logs; full export excluded; verification separate.
+process_wall_time,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,process_wall_time_at_0.1_pct,8.17,s,recorded,Median of five GNU time logs; includes strategy export; verification separate.
+process_wall_time,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5090,process_wall_time_at_0.1_pct,0.68,s,recorded,Median of five GNU time logs; includes strategy export; verification separate.
+process_wall_time,SB001,GTOpen,Open source,,,RTX 5090,process_wall_time_at_0.1_pct,49.29,s,recorded,Median of five GNU time logs; includes strategy export; verification separate.
+process_wall_time,SB003,GTOpen,Open source,,,RTX 5090,process_wall_time_at_0.1_pct,1.92,s,recorded,Median of five GNU time logs; includes strategy export; verification separate.
+process_wall_time,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,process_wall_time_at_0.1_pct,11.45,s,recorded,Median of five GNU time logs; includes strategy export; verification separate.
+process_wall_time,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5090,process_wall_time_at_0.1_pct,0.76,s,recorded,Median of five GNU time logs; includes strategy export; verification separate.
+process_wall_time,SB001,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,process_wall_time_at_0.1_pct,28.958152,s,recorded,Original entrant final report; includes compressed export; median of three runs.
+process_wall_time,SB003,GPT-6.2 Sol,AI,Codex CLI,Extra high,RTX 5060 Ti,process_wall_time_at_0.1_pct,0.857527,s,recorded,Original entrant final report; includes compressed export; median of three runs.
+process_wall_time,SB001,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,process_wall_time_at_0.1_pct,42.01,s,recorded,Original entrant final report; full export excluded; median of two SB001/five SB003 runs.
+process_wall_time,SB003,Claude Opus 5.5,AI,Claude Code,Extra high,RTX 5060 Ti,process_wall_time_at_0.1_pct,1.02,s,recorded,Original entrant final report; full export excluded; median of two SB001/five SB003 runs.
+process_wall_time,SB001,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,process_wall_time_at_0.1_pct,35.5,s,recorded,Original entrant final report; includes compressed export; GNU time.
+process_wall_time,SB003,Gemini 4 Neon,AI,Antigravity,High,RTX 5060 Ti,process_wall_time_at_0.1_pct,1.82,s,recorded,Original entrant final report; includes compressed export; GNU time.
