@@ -473,3 +473,33 @@ development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,five_hour_quota_start,0,perce
 development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,five_hour_quota_end,100,percent,observed_quota_snapshot,Archived Codex quota records.
 development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,weekly_quota_start,69,percent,observed_quota_snapshot,Archived Codex quota records.
 development_usage,,GPT-6.2 Astra,AI,Codex CLI,Max,,weekly_quota_end,85,percent,observed_quota_snapshot,Archived Codex quota records.
+controlled_timing,SB001,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,time_to_1.0_pct,71.6,s,recorded,Agent-submitted; provisional.
+controlled_timing,SB001,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,time_to_0.5_pct,97.6,s,recorded,Agent-submitted; provisional.
+controlled_timing,SB001,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,time_to_0.3_pct,130.0,s,recorded,Agent-submitted; provisional.
+controlled_timing,SB001,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,time_to_0.1_pct,247.0,s,recorded,Agent-submitted; provisional.
+resource_usage,SB001,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,peak_host_rss,10.362167358398438,GiB,recorded,Agent-submitted; provisional.
+resource_usage,SB001,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,peak_device_vram,14.546875,GiB,recorded,Agent-submitted; provisional.
+convergence_export,SB001,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,iterations_to_0.1_pct,380,iterations,recorded,Agent-submitted; provisional.
+convergence_export,SB001,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,strategy_export_size,11952807295,bytes,recorded,Agent-reported; export deleted; regeneration required.
+representative_verification,SB001,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.09645,percent,agent_reported,CPU best-response reference validation; external audit pending.
+controlled_timing,SB001,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,end_to_end_wall_time,259.16,s,recorded,Agent-submitted; provisional.
+controlled_timing,SB003,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,time_to_1.0_pct,0.8,s,recorded,Agent-submitted; provisional.
+controlled_timing,SB003,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,time_to_0.5_pct,1.2,s,recorded,Agent-submitted; provisional.
+controlled_timing,SB003,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,time_to_0.3_pct,1.5,s,recorded,Agent-submitted; provisional.
+controlled_timing,SB003,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,time_to_0.1_pct,3.0,s,recorded,Agent-submitted; provisional.
+resource_usage,SB003,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,peak_host_rss,1.1753311157226562,GiB,recorded,Agent-submitted; provisional.
+resource_usage,SB003,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,peak_device_vram,0.95703125,GiB,recorded,Agent-submitted; provisional.
+convergence_export,SB003,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,iterations_to_0.1_pct,220,iterations,recorded,Agent-submitted; provisional.
+convergence_export,SB003,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,strategy_export_size,613539622,bytes,recorded,Agent-reported; export retained.
+representative_verification,SB003,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,exploitability_pct_of_pot,0.09719,percent,agent_reported,CPU best-response reference validation; external audit pending.
+controlled_timing,SB003,Muse Ember 1.1,AI,Muse Code,Max,RTX 5060 Ti,end_to_end_wall_time,4.36,s,recorded,Agent-submitted; provisional.
+development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,fresh_input_tokens,317821,tokens,recorded,Muse session accounting; reasoning is not added to total.
+development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,cache_read_tokens,29911228,tokens,recorded,Muse session accounting; reasoning is not added to total.
+development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,output_tokens,149889,tokens,recorded,Muse session accounting; reasoning is not added to total.
+development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,reasoning_tokens,81435,tokens,recorded,Muse session accounting; reasoning is not added to total.
+development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,total_tokens,30378938,tokens,recorded,Muse session accounting; reasoning is not added to total.
+development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,session_recorded_api_cost,0,USD,promotional,Zero-cost promotional access; not a paid invoice.
+development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,estimated_api_equivalent_cost,0.134531076,USD,estimated,Normal tariff estimate; excludes hardware and electricity.
+development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,observed_agent_elapsed_time,3017,s,observed_session_span,Voluntary completion; exit code 0.
+development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,completed_model_calls,156,calls,recorded,Agent-submitted; provisional.
+development_usage,,Muse Ember 1.1,AI,Muse Code,Max,,failed_model_calls,0,calls,recorded,Agent-submitted; provisional.

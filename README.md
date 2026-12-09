@@ -22,6 +22,7 @@ BTN vs BB · K♠5♦2♣ · 5 BB pot · 97.5 BB effective stack remaining · 1 
 | GPT-6.2 Astra | AI | Codex CLI | Max | RTX 5060 Ti | 15.107 | 21.126 | 27.129 | 50.077 | 0.74 | 8.37 | 0h 45m | $6.24 | 100 |
 | Amazon Ergo 1.0 | AI | Pi | Max | RTX 5060 Ti | 35.2 | 49.3 | 63.4 | 112.9 | 4.32 | 14.81 | 2h 21m | $4.25 | N/A |
 | Kimi K3.1 Pro | AI | Pi | Max | RTX 5060 Ti | 38.400 | 51.200 | 68.300 | 166.500 | 9.97 | 13.75 | 1h 13m | $11.13 | N/A |
+| Muse Ember 1.1 | AI | Muse Code | Max | RTX 5060 Ti | 71.600 | 97.600 | 130.000 | 247.000 | 10.36 | 14.55 | 0h 50m | $0.13 | N/A |
 | b-inary/postflop-solver | Open source | — | — | i7 8C | 118.267 | 162.930 | 207.831 | 463.214 | 5.76 | N/A | — | — | — |
 | MiniMax M4* | AI | Pi | Max | RTX 5060 Ti | 113.367 | 178.038 | 253.510 | 598.496 | 0.18 | 11.75 | 2h 47m | $4.27 | N/A |
 | GTOpen | Open source | — | — | i7 8C | 396.4 | 563.3 | 729.5 | 1318.8 | 9.39 | N/A | — | — | — |
@@ -46,6 +47,7 @@ BTN vs BB · A♠K♦7♠ · 20 BB pot · 90 BB effective stack remaining · 1 b
 | GPT-6.2 Astra | AI | Codex CLI | Max | RTX 5060 Ti | 0.344 | 0.472 | 0.574 | 1.037 | 0.48 | 0.66 | 0h 45m | $6.24 | 100 |
 | Gemini 4 Neon | AI | Antigravity | High | RTX 5060 Ti | 0.505 | 0.692 | 0.907 | 1.607 | 0.31 | 0.34 | 1h 50m | $15.33 | 53 |
 | Amazon Ergo 1.0 | AI | Pi | Max | RTX 5060 Ti | 1.0 | 1.3 | 1.7 | 3.2 | 0.55 | 0.68 | 2h 21m | $4.25 | N/A |
+| Muse Ember 1.1 | AI | Muse Code | Max | RTX 5060 Ti | 0.800 | 1.200 | 1.500 | 3.000 | 1.18 | 0.96 | 0h 50m | $0.13 | N/A |
 | Kimi K3.1 Pro | AI | Pi | Max | RTX 5060 Ti | 1.000 | 1.800 | 2.200 | 3.200 | 0.88 | 0.93 | 1h 13m | $11.13 | N/A |
 | GTOpen | Open source | — | — | RTX 5060 Ti | 1.0 | 1.5 | 2.0 | 3.8 | 1.18 | 1.21 | — | — | — |
 | b-inary/postflop-solver | Open source | — | — | i7 8C | 4.132 | 4.719 | 6.491 | 12.423 | 0.22 | N/A | — | — | — |
@@ -95,3 +97,6 @@ Feedback, comparable submissions and research enquiries are welcome at [research
 The original game specifications, published aggregate benchmark data and original methodology text are licensed under the [Creative Commons Attribution 4.0 International Licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), to the extent GTOSolve holds the relevant rights. Third-party material, GTOSolve branding, website software, solver implementations and unpublished research are excluded.
 
 Suggested attribution: **GTOSolve Bench v0.1 (2026)** — https://gtosolve.com. Include the licence link and indicate any changes when reusing the material.
+
+
+Muse Ember 1.1 (META-001) was tested on RTX 5060 Ti using Muse Code 1.4.28 at maximum reasoning effort. It finished voluntarily after 50m 17s. Actual inference cost was $0.00 under the Meta API promotion; estimated normal API-equivalent cost was $0.13453 for the entire development session. Results are provisional pending external audit. The agent reported CPU reference validation on both games; the SB001 export requires regeneration.

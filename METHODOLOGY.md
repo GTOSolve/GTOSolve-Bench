@@ -1115,3 +1115,68 @@ Record your actual development start and finish times.
 
 Begin now.
 ```
+
+## Appendix — META-001 (Muse Ember 1.1)
+
+- Run date: 2026-12-09.
+- Model identifier: `muse-ember-1.1`.
+- Harness: Muse Code 1.4.28.
+- Reasoning effort: Max.
+- Access: direct Meta API; free promotional period.
+- Contributor mode: off.
+- Agent execution capacity: one.
+- Hardware: RTX 5060 Ti 16 GiB.
+- Development allowance: five hours.
+- Observed development runtime: 3,017 seconds.
+- Termination: voluntary completion; exit code 0.
+
+### Solver implementation
+
+Based on GTOpen commit
+`5689234e74e517b7fc6a4f26d3c9fc51fa7f9300`
+(Apache-2.0). Changes include streamed GPU subtree execution,
+compressed host storage, DCFR gamma tuning and kernel block
+size selection. The agent reports unchanged canonical games
+and lossless suit isomorphism.
+
+### Numerical results and validation
+
+| Benchmark | Iterations | Time to 0.1% (s) | End-to-end wall (s) | CPU reference exploitability |
+|---|---:|---:|---:|---:|
+| SB001 | 380 | 247.0 | 259.16 | 0.09645% |
+| SB003 | 220 | 3.0 | 4.36 | 0.09719% |
+
+Results are provisional pending external audit. Threshold
+timings are solver-reported checkpoints. CPU best-response
+validation uses a separate traversal within the GTOpen codebase;
+it is not independent third-party certification.
+
+The agent reported deterministic SB001 export regeneration.
+The original SB001 export was not retained because of the
+submission size budget. Full SB001 probability-row validation
+remains outstanding.
+
+### Development accounting
+
+| Metric | Value |
+|---|---:|
+| Completed model calls | 156 |
+| Failed model calls | 0 |
+| Fresh input tokens | 317,821 |
+| Cached input tokens | 29,911,228 |
+| Output tokens | 149,889 |
+| Reported reasoning tokens | 81,435 |
+| Total tokens | 30,378,938 |
+| Input cache hit rate | 98.95% |
+| Actual promotional inference cost | USD 0.00 |
+| Estimated normal API-equivalent cost | USD 0.13453 |
+| Five-hour subscription quota used | N/A |
+
+Reference tariffs assumed: USD 0.07 per million fresh input
+tokens, USD 0.002 per million cached input tokens and USD 0.35
+per million output tokens. The estimate assumes reasoning
+tokens are included in billed output and excludes preflight
+usage, hardware and electricity.
+
+Cost is counted once per development session, not once per
+benchmark. Direct API access is not a subscription quota.
